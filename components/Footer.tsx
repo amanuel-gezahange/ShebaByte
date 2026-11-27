@@ -1,17 +1,18 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import LinkedInIcon from "./LinkedInIcon";
-import { contact } from "@/lib/data";
+import { contact, products } from "@/lib/data";
 
 const cols = [
   { h: "Company", l: [["What we do", "/#services"], ["How it works", "/#process"], ["Why us", "/#why"]] },
+  { h: "Products", l: products.map((p) => [p.name, `/products/${p.slug}`]) },
   { h: "Resources", l: [["FAQ", "/#faq"], ["Contact", "/#contact"]] },
 ];
 
 export default function Footer() {
   return (
     <footer className="bg-slate-900 text-sm text-slate-400">
-      <div className="mx-auto grid max-w-5xl gap-10 px-5 py-14 md:grid-cols-[1.6fr_1fr_1fr_1.6fr]">
+      <div className="mx-auto grid max-w-5xl gap-10 px-5 py-14 sm:grid-cols-2 md:grid-cols-[1.6fr_1fr_1fr_1fr_1.6fr]">
         <div><Logo light /><p className="mt-4 max-w-xs leading-relaxed">Your business is our business. Technology built with care.</p></div>
         {cols.map((c) => (
           <div key={c.h}>

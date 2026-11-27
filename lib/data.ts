@@ -1,4 +1,8 @@
-import { Hammer, Layers, Handshake, BadgeCheck, FileText, KeyRound, Headset, Target, Wallet, ShieldCheck, LifeBuoy, type LucideIcon } from "lucide-react";
+import {
+  Hammer, Layers, Handshake, BadgeCheck, FileText, KeyRound, Headset, Target, Wallet, ShieldCheck, LifeBuoy,
+  Boxes, ScanBarcode, BarChart3, Users, Lock, History, Database, Server, Smartphone, Building2, GraduationCap, Receipt, UserCheck,
+  type LucideIcon,
+} from "lucide-react";
 
 export const pillars: { icon: LucideIcon; title: string; text: string }[] = [
   { icon: Hammer, title: "Built around you", text: "Every solution is designed for the way your business actually works — not forced into a generic template." },
@@ -27,7 +31,99 @@ export const reasons: { icon: LucideIcon; title: string; text: string }[] = [
   { icon: LifeBuoy, title: "Ongoing support", text: "Maintenance and help after launch, by phone or WhatsApp." },
 ];
 
-export const needs = ["A digital solution for my business", "Not sure yet — let's talk", "Partnership or something else"] as const;
+export const needs = ["A digital solution for my business", "PharmaTrack for my pharmacy or chain", "Not sure yet — let's talk", "Partnership or something else"] as const;
+
+/* ---------- Products ---------- */
+
+export type ProductScreen = "inventory" | "inventory-detail" | "pos" | "report" | "team" | "phone";
+
+export const pharmatrack = {
+  slug: "pharmatrack",
+  name: "PharmaTrack",
+  category: "Pharmacy management platform",
+  tagline: "Run your pharmacy like a business.",
+  summary:
+    "Inventory, point of sale, daily reports and staff accounts for pharmacies in Ethiopia. Every sale, every batch and every birr in one place, on any phone or computer.",
+  url: "https://pharmatracket.com",
+  signupUrl: "https://pharmatracket.com/signup",
+  demoUrl: "https://pharmatracket.com/demo",
+  pricingUrl: "https://pharmatracket.com/pricing",
+  trialDays: 30,
+  facts: [
+    { title: "Priced in birr", text: "Monthly or yearly, nothing charged automatically" },
+    { title: "National medicine list", text: "Pick a medicine instead of typing it" },
+    { title: "Phone and computer", text: "Opens in the browser, updates itself" },
+    { title: "Private to your pharmacy", text: "Owner and staff roles, every change logged" },
+  ],
+  // Most asked-for first: the stock, the counter, the money, the staff.
+  capabilities: [
+    {
+      icon: Boxes,
+      screen: "inventory-detail" as ProductScreen,
+      tag: "Inventory management",
+      title: "Stop losing stock to expiry",
+      text: "Every batch carries its expiry date. Medicines that are expired, running low or close to expiry come first, and everything else stays out of the way.",
+      points: ["Soonest-expiring batch is always sold first (FEFO)", "Warnings 90 days before anything expires", "Import opening stock from a spreadsheet"],
+      alt: "The PharmaTrack inventory screen listing the medicines that need attention first",
+    },
+    {
+      icon: ScanBarcode,
+      screen: "pos" as ProductScreen,
+      tag: "Point of sale",
+      title: "Sell fast at the counter",
+      text: "Type a few letters or scan a barcode, press Enter, record the sale. Stock comes off the right batch by itself and the receipt is ready.",
+      points: ["Sell by the tablet, strip or box", "Finds the medicine even when it is misspelled", "Refunds that put stock back or write it off"],
+      alt: "The PharmaTrack point of sale screen with two medicines in a sale and the total",
+    },
+    {
+      icon: BarChart3,
+      screen: "report" as ProductScreen,
+      tag: "Reports and analytics",
+      title: "Know your money every day",
+      text: "What the pharmacy took today, what the cash drawer should hold tonight, and what it actually earned after cost.",
+      points: ["Takings by payment method: cash, Telebirr, CBE Birr, transfer", "Profit and margin, visible to owners only", "Best sellers and busiest hours, for any past day"],
+      alt: "The PharmaTrack sales summary screen with the day's total and best sellers",
+    },
+    {
+      icon: Users,
+      screen: "team" as ProductScreen,
+      tag: "Staff management",
+      title: "Stay in control of your team",
+      text: "Give each person their own login. Staff sell and receive stock; cost prices and profit stay with the owner.",
+      points: ["Owner and staff roles, unlimited accounts", "Every edit recorded: who, when, from what to what, and why", "Remove someone and their access ends at once"],
+      alt: "The PharmaTrack staff management screen listing the pharmacy's team and their roles",
+    },
+  ],
+  trust: [
+    { icon: Lock, title: "Isolated by the database", text: "Row-level security limits every query to the signed-in pharmacy. No pharmacy can ever see another's data, even by mistake in application code." },
+    { icon: ShieldCheck, title: "Roles enforced server-side", text: "Owner and staff permissions are checked in the database, not just hidden in the interface." },
+    { icon: History, title: "Complete audit trail", text: "Changes to medicines and batches are recorded with who, when, before and after, and the reason." },
+    { icon: Database, title: "Transaction-safe stock", text: "Sales and refunds run as single database transactions. Two cashiers can't oversell the same stock, and a return can't be counted twice." },
+    { icon: Server, title: "Backed up daily", text: "Hosted on managed infrastructure with daily database backups. Your data stays yours, even if you stop paying." },
+    { icon: Smartphone, title: "Nothing to install", text: "Works in the browser on any phone, tablet or computer. Updates ship automatically; there is no software to maintain on site." },
+  ],
+  enterprise: [
+    { icon: Building2, title: "Pharmacy chains and wholesalers", text: "Custom plans for organisations with several branches, priced per site." },
+    { icon: GraduationCap, title: "Set-up and training included", text: "We load your opening stock and train your staff, on site or remotely." },
+    { icon: UserCheck, title: "A named contact person", text: "One person who knows your business and picks up the phone." },
+    { icon: Receipt, title: "Invoice and bank-transfer payment", text: "Procurement-friendly billing, monthly or yearly, with proper invoices." },
+  ],
+  steps: [
+    { title: "Create your account", text: "Sign up, name your pharmacy and invite your staff. It takes about two minutes." },
+    { title: "Add your stock", text: "Import a spreadsheet, or pick medicines from the national list and enter what is on the shelf." },
+    { title: "Start selling", text: "Open Point of sale on any phone or computer. Your reports fill in by themselves." },
+  ],
+  faqs: [
+    { q: "Do I need a computer?", a: "No. PharmaTrack works on any phone, tablet or computer with a browser." },
+    { q: "Can my staff see my profit?", a: "No. Cost prices and profit are visible to owners only." },
+    { q: "Is my data safe?", a: "Each pharmacy's data is kept separate from every other pharmacy's at the database level, every change is logged, and the database is backed up every day." },
+    { q: "Can I use a barcode scanner?", a: "Yes. Any USB or Bluetooth barcode scanner works, or you can scan with your phone's camera." },
+    { q: "What happens when the free trial ends?", a: "You choose a plan. If you are not ready, your data stays safe and you can still view it." },
+    { q: "We have several branches. Can you help?", a: "Yes. Talk to us about an Enterprise plan: we set up each branch, train the staff and give you a named contact person." },
+  ],
+};
+
+export const products = [pharmatrack];
 
 export const site = {
   name: "ShebaByte",

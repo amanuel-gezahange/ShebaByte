@@ -28,6 +28,9 @@ Without Gmail credentials the form works in development (messages are logged) bu
 ## Content
 All copy lives in `lib/data.ts` (services, process, FAQ, contact details). Set `contact.linkedin` to show LinkedIn links.
 
+### Products
+Product pages live under `app/products/<slug>/` and read their copy from `lib/data.ts` (`pharmatrack`, listed in `products`). PharmaTrack's screenshots are in `public/products/pharmatrack/` and come from the PharmaTrack repo's `public/screens/*-light.png`; copy them again after the product's UI changes.
+
 ## Deploy (Vercel)
 1. Push to GitHub and import the repo in Vercel.
 2. Add the environment variables above in Project → Settings → Environment Variables.

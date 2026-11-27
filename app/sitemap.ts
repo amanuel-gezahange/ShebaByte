@@ -1,6 +1,10 @@
 import type { MetadataRoute } from "next";
-import { site } from "@/lib/data";
+import { products, site } from "@/lib/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: site.url, lastModified: new Date(), changeFrequency: "monthly", priority: 1 }];
+  const lastModified = new Date();
+  return [
+    { url: site.url, lastModified, changeFrequency: "monthly", priority: 1 },
+    ...products.map((p) => ({ url: `${site.url}/products/${p.slug}`, lastModified, changeFrequency: "monthly" as const, priority: 0.8 })),
+  ];
 }

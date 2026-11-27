@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import Commitments from "@/components/Commitments";
 import Services from "@/components/Services";
+import Products from "@/components/Products";
 import Process from "@/components/Process";
 import WhyUs from "@/components/WhyUs";
 import CTA from "@/components/CTA";
@@ -13,6 +14,7 @@ export default function Home() {
       <Hero />
       <Commitments />
       <Services />
+      <Products />
       <Process />
       <WhyUs />
       <CTA />
