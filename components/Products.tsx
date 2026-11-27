@@ -6,9 +6,9 @@ import Section from "./Section";
 
 export default function Products() {
   return (
-    // Lands with the heading just under the navbar (skipping the section's top padding), so the product card is in view.
-    <Section id="products" alt center scrollMt="-scroll-mt-2" eyebrow="Our products" title="Software we build, run and support" text="Alongside custom projects, ShebaByte builds its own products: ready to use, priced in birr, and backed by the same team.">
-      <article className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
+    // "/#products" targets the card itself, so the link lands on the product with the card just under the navbar.
+    <Section alt center eyebrow="Our products" title="Software we build, run and support" text="Alongside custom projects, ShebaByte builds its own products: ready to use, priced in birr, and backed by the same team.">
+      <article id="products" className="scroll-mt-20 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
         <div className="grid items-center gap-10 p-8 sm:p-10 lg:grid-cols-[1fr_1.1fr] lg:gap-14">
           <div className="text-left">
             <div className="flex flex-wrap items-center gap-2">
