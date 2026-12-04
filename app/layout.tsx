@@ -3,32 +3,33 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { contact, site } from "@/lib/data";
+import { site } from "@/lib/data";
+import { JsonLd, siteLd } from "@/lib/seo";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "ShebaByte — Technology & Software for Business", template: "%s · ShebaByte" },
+  title: { default: site.title, template: "%s · ShebaByte" },
   description: site.description,
-  openGraph: { type: "website", siteName: site.name, title: "ShebaByte — Technology & Software for Business", description: site.description, locale: "en_US" },
-  twitter: { card: "summary_large_image", title: "ShebaByte — Technology & Software for Business", description: site.description },
-  robots: { index: true, follow: true },
+  keywords: site.keywords,
+  applicationName: site.name,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  publisher: site.name,
+  category: "technology",
+  openGraph: { type: "website", siteName: site.name, title: site.title, description: site.description, locale: "en_US" },
+  twitter: { card: "summary_large_image", title: site.title, description: site.description },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
+  // Paste the codes from Google Search Console and Bing Webmaster Tools into the hosting environment variables.
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+    other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined,
+  },
+  other: { "geo.region": "ET", "geo.placename": "Gelan, Ethiopia" },
 };
 
 export const viewport: Viewport = { themeColor: "#2563eb" };
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: site.name,
-  url: site.url,
-  description: site.description,
-  email: contact.email,
-  telephone: contact.phones[0],
-  address: { "@type": "PostalAddress", addressLocality: "Gelan, Sidama, Awash", addressCountry: "ET" },
-  ...(contact.linkedin ? { sameAs: [contact.linkedin] } : {}),
-};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -38,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Navbar />
         {children}
         <Footer />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+        <JsonLd data={siteLd} />
       </body>
     </html>
   );

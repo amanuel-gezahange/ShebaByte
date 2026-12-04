@@ -4,13 +4,15 @@ import { ArrowRight, ArrowUpRight, CheckCircle2, Play, Plus } from "lucide-react
 import { pharmatrack as p, site } from "@/lib/data";
 import { ProductScreenshot, Window } from "@/components/ProductScreenshot";
 import Section from "@/components/Section";
+import { JsonLd, ORG_ID, breadcrumbLd, faqLd } from "@/lib/seo";
 
-const title = `${p.name} — Pharmacy management software for Ethiopia`;
-const description = `${p.name} by ShebaByte: ${p.summary}`;
+const title = `Pharmacy Management Software in Ethiopia — ${p.name}`;
+const description = `${p.name} is pharmacy management software for Ethiopia: inventory with expiry tracking, point of sale, daily reports and staff accounts. Free ${p.trialDays}-day trial.`;
 
 export const metadata: Metadata = {
-  title: p.name,
+  title: { absolute: title },
   description,
+  keywords: ["pharmacy management software Ethiopia", "pharmacy software Ethiopia", "pharmacy POS Ethiopia", "pharmacy inventory system", "drug store software Addis Ababa", p.name],
   alternates: { canonical: `/products/${p.slug}` },
   openGraph: { title, description, type: "website", url: `/products/${p.slug}` },
   twitter: { card: "summary_large_image", title, description },
@@ -25,7 +27,9 @@ const jsonLd = {
   url: p.url,
   description: p.summary,
   offers: { "@type": "Offer", priceCurrency: "ETB", url: p.pricingUrl },
-  publisher: { "@type": "Organization", name: site.name, url: site.url },
+  publisher: { "@id": ORG_ID },
+  areaServed: { "@type": "Country", name: "Ethiopia" },
+  image: `${site.url}/products/${p.slug}/inventory.png`,
 };
 
 const Tick = () => <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" aria-hidden />;
@@ -175,7 +179,9 @@ export default function PharmaTrackPage() {
         </div>
       </section>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <JsonLd data={jsonLd} />
+      <JsonLd data={faqLd(p.faqs)} />
+      <JsonLd data={breadcrumbLd([["Home", "/"], ["Products", "/#products"], [p.name, `/products/${p.slug}`]])} />
     </main>
   );
 }

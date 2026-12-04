@@ -42,12 +42,12 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#2563eb0d_1px,transparent_1px),linear-gradient(to_bottom,#2563eb0d_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" />
       <div className="relative mx-auto grid max-w-5xl items-center gap-16 px-5 lg:grid-cols-[1.15fr_1fr]">
         <div>
-          <span className="inline-block rounded-full border border-blue-200 bg-white px-3.5 py-1 text-xs font-semibold tracking-wide text-blue-700">Technology company</span>
+          <span className="inline-block rounded-full border border-blue-200 bg-white px-3.5 py-1 text-xs font-semibold tracking-wide text-blue-700">Software company in Ethiopia</span>
           <h1 className="mt-5 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.4rem] lg:leading-[1.08]">
-            We build software that <span className="text-blue-600">moves your business forward.</span>
+            We build software and websites that <span className="text-blue-600">move your business forward.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-slate-600">
-            ShebaByte designs and builds modern digital solutions, tailored to the way you work and ready to grow with you.
+            ShebaByte designs and builds websites, custom software and business systems for companies in Addis Ababa and across Ethiopia, tailored to the way you work and ready to grow with you.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/#contact" className="btn !px-6 !py-3">Book a free chat <ArrowRight className="h-4 w-4" /></Link>

@@ -7,6 +7,11 @@ import WhyUs from "@/components/WhyUs";
 import CTA from "@/components/CTA";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
+import type { Metadata } from "next";
+import { faqs } from "@/lib/data";
+import { JsonLd, faqLd } from "@/lib/seo";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
@@ -20,6 +25,7 @@ export default function Home() {
       <CTA />
       <FAQ />
       <Contact />
+      <JsonLd data={faqLd(faqs)} />
     </main>
   );
 }
