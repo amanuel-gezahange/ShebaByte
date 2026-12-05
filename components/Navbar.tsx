@@ -11,6 +11,7 @@ const links = [
   { href: "/#why", label: "Why us" },
   { href: "/guides", label: "Guides" },
   { href: "/#faq", label: "FAQ" },
+  { href: "/am", label: "አማርኛ" },
 ];
 
 export default function Navbar() {

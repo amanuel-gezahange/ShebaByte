@@ -11,7 +11,7 @@ import type { Metadata } from "next";
 import { faqs } from "@/lib/data";
 import { JsonLd, faqLd } from "@/lib/seo";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = { alternates: { canonical: "/", languages: { en: "/", am: "/am", "x-default": "/" } } };
 
 export default function Home() {
   return (
