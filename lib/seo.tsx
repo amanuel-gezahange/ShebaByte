@@ -69,3 +69,17 @@ export const serviceLd = (s: { title: string; description: string; slug: string 
   provider: { "@id": ORG_ID },
   areaServed,
 });
+
+export const articleLd = (g: { title: string; description: string; slug: string; date: string }) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: g.title,
+  description: g.description,
+  datePublished: g.date,
+  dateModified: g.date,
+  inLanguage: "en",
+  image: `${site.url}/guides/${g.slug}/opengraph-image`,
+  mainEntityOfPage: `${site.url}/guides/${g.slug}`,
+  author: { "@id": ORG_ID },
+  publisher: { "@id": ORG_ID },
+});

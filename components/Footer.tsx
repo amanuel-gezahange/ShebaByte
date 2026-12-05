@@ -6,7 +6,7 @@ import { contact, products, services } from "@/lib/data";
 const cols = [
   { h: "Services", l: services.map((s) => [s.name, `/services/${s.slug}`]) },
   { h: "Products", l: products.map((p) => [p.name, `/products/${p.slug}`]) },
-  { h: "Company", l: [["How it works", "/#process"], ["Why us", "/#why"], ["FAQ", "/#faq"], ["Contact", "/#contact"]] },
+  { h: "Company", l: [["How it works", "/#process"], ["Why us", "/#why"], ["Guides", "/guides"], ["FAQ", "/#faq"], ["Contact", "/#contact"]] },
 ];
 
 export default function Footer() {

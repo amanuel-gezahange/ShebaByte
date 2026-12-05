@@ -1,0 +1,24 @@
+import { ImageResponse } from "next/og";
+import { guides } from "@/lib/guides";
+
+export const alt = "ShebaByte — guides for business owners in Ethiopia";
+export const size = { width: 1200, height: 630 };
+export const contentType = "image/png";
+export const generateStaticParams = () => guides.map((g) => ({ slug: g.slug }));
+
+export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const s = guides.find((x) => x.slug === slug);
+  return new ImageResponse(
+    (
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 90, background: "#0f172a", color: "white" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 32, color: "#94a3b8" }}>
+          <span style={{ color: "#60a5fa", fontWeight: 700 }}>ShebaByte</span><span>·</span><span>Guides</span>
+        </div>
+        <div style={{ fontSize: 64, fontWeight: 800, marginTop: 28, lineHeight: 1.1 }}>{s?.title ?? "Software development in Ethiopia"}</div>
+        <div style={{ fontSize: 28, color: "#94a3b8", marginTop: 40 }}>Plain-language guides for businesses in Ethiopia</div>
+      </div>
+    ),
+    size,
+  );
+}

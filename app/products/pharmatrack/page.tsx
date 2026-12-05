@@ -162,6 +162,9 @@ export default function PharmaTrackPage() {
             </details>
           ))}
         </div>
+        <p className="mx-auto mt-10 max-w-3xl text-left text-lg">
+          Still comparing options? <Link href="/guides/choose-pharmacy-software-ethiopia" className="font-semibold text-blue-600 hover:underline">How to choose pharmacy management software in Ethiopia <ArrowRight className="inline h-4 w-4" /></Link>
+        </p>
       </Section>
 
       {/* CTA */}

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, MessageCircle, Plus } from "lucide-react";
 import { contact, pharmatrack, services, steps } from "@/lib/data";
+import { guides } from "@/lib/guides";
 import { JsonLd, breadcrumbLd, faqLd, serviceLd } from "@/lib/seo";
 import Section from "@/components/Section";
 import CTA from "@/components/CTA";
@@ -32,6 +33,7 @@ export default async function ServicePage({ params }: Props) {
   const s = services.find((x) => x.slug === slug);
   if (!s) notFound();
   const others = services.filter((x) => x.slug !== s.slug);
+  const guide = guides.find((g) => g.service === s.slug);
 
   return (
     <main id="main">
@@ -107,6 +109,11 @@ export default async function ServicePage({ params }: Props) {
             </details>
           ))}
         </div>
+        {guide && (
+          <p className="mx-auto mt-10 max-w-3xl text-left text-lg">
+            Want to read more first? <Link href={`/guides/${guide.slug}`} className="font-semibold text-blue-600 hover:underline">{guide.title} <ArrowRight className="inline h-4 w-4" /></Link>
+          </p>
+        )}
       </Section>
 
       {/* Other services */}

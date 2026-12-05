@@ -33,6 +33,9 @@ Each entry in `services` (`lib/data.ts`) becomes a page at `/services/<slug>` ai
 
 Set `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` to the codes from Google Search Console and Bing Webmaster Tools, then submit `/sitemap.xml` in each.
 
+### Guides
+Articles in `lib/guides.ts` become pages at `/guides/<slug>`, each answering one question people search for. Add an entry to publish a new guide; it appears in the guides index and sitemap automatically. Keep them factual: no invented prices or client names.
+
 ### Products
 Product pages live under `app/products/<slug>/` and read their copy from `lib/data.ts` (`pharmatrack`, listed in `products`). PharmaTrack's screenshots are in `public/products/pharmatrack/` and come from the PharmaTrack repo's `public/screens/*-light.png`; copy them again after the product's UI changes.
 
