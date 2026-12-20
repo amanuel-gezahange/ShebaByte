@@ -1,4 +1,4 @@
-import { contact, products, services, site } from "@/lib/data";
+import { contact, services, site } from "@/lib/data";
 
 /** Structured data (schema.org) that tells search engines who ShebaByte is, where it works and what it offers. */
 
@@ -30,15 +30,12 @@ export const siteLd = {
       telephone: contact.phones[0].replace(/\s/g, ""),
       address: { "@type": "PostalAddress", streetAddress: "Gelan, Sidama, Awash", addressCountry: "ET" },
       areaServed,
-      knowsAbout: ["Software development", "Website development", "Web design", "Mobile app development", "Inventory management software", "Point of sale systems", "Pharmacy management software"],
+      knowsAbout: ["Software development", "Website development", "Web design", "Mobile app development", "Inventory management software", "Point of sale systems"],
       contactPoint: { "@type": "ContactPoint", contactType: "sales", telephone: contact.phones[0].replace(/\s/g, ""), email: contact.email, areaServed: "ET", availableLanguage: ["English", "Amharic"] },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "Services and products",
-        itemListElement: [
-          ...services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.title, url: `${site.url}/services/${s.slug}` } })),
-          ...products.map((p) => ({ "@type": "Offer", itemOffered: { "@type": "SoftwareApplication", name: p.name, url: `${site.url}/products/${p.slug}` } })),
-        ],
+        name: "Services",
+        itemListElement: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.title, url: `${site.url}/services/${s.slug}` } })),
       },
       ...(contact.linkedin ? { sameAs: [contact.linkedin] } : {}),
     },

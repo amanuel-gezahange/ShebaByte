@@ -1,12 +1,15 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import { site } from "@/lib/data";
+import { dbConfigured } from "@/lib/supabase";
 import { JsonLd, siteLd } from "@/lib/seo";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const grotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-grotesk" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -29,16 +32,17 @@ export const metadata: Metadata = {
   other: { "geo.region": "ET", "geo.placename": "Gelan, Ethiopia" },
 };
 
-export const viewport: Viewport = { themeColor: "#2563eb" };
+export const viewport: Viewport = { themeColor: "#070a12", colorScheme: "dark" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={`${inter.variable} ${grotesk.variable}`}>
       <body className="font-sans">
         <a href="#main" className="sr-only z-[60] rounded-md bg-white px-4 py-2 font-semibold text-blue-700 shadow focus:not-sr-only focus:fixed focus:top-3 focus:left-3">Skip to content</a>
-        <Navbar />
+        <Navbar hasReviews={dbConfigured} />
         {children}
         <Footer />
+        <WhatsAppButton />
         <JsonLd data={siteLd} />
       </body>
     </html>

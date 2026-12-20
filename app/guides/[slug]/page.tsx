@@ -37,46 +37,46 @@ export default async function GuidePage({ params }: Props) {
   return (
     <main id="main">
       <article>
-        <header className="border-b border-slate-200 bg-gradient-to-b from-blue-50/70 to-white pt-32 pb-14">
+        <header className="hero-bg border-b border-white/10 pt-32 pb-14">
           <div className="mx-auto max-w-3xl px-5">
-            <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
-              <Link href="/" className="hover:text-slate-900">ShebaByte</Link> <span aria-hidden>/</span> <Link href="/guides" className="hover:text-slate-900">Guides</Link>
+            <nav aria-label="Breadcrumb" className="text-sm text-dim">
+              <Link href="/" className="hover:text-fg">ShebaByte</Link> <span aria-hidden>/</span> <Link href="/guides" className="hover:text-fg">Guides</Link>
             </nav>
-            <h1 className="mt-6 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:leading-[1.1]">{g.title}</h1>
-            <p className="mt-5 text-sm text-slate-500">By the ShebaByte team · <time dateTime={g.date}>{formatDate(g.date)}</time></p>
+            <h1 className="mt-6 text-4xl font-bold tracking-tight text-fg sm:text-5xl lg:leading-[1.1]">{g.title}</h1>
+            <p className="mt-5 text-sm text-dim">By the ShebaByte team · <time dateTime={g.date}>{formatDate(g.date)}</time></p>
           </div>
         </header>
 
         <div className="mx-auto max-w-3xl px-5 py-14 text-lg leading-relaxed">
-          <p className="text-xl leading-relaxed text-slate-700">{g.intro}</p>
+          <p className="text-xl leading-relaxed text-fg/90">{g.intro}</p>
           {g.sections.map((s) => (
             <section key={s.h} className="mt-12">
-              <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">{s.h}</h2>
+              <h2 className="text-2xl font-bold tracking-tight text-fg sm:text-3xl">{s.h}</h2>
               {s.p?.map((t) => <p key={t} className="mt-4">{t}</p>)}
               {s.list && (
-                <ul className="mt-5 list-disc space-y-3 pl-6 marker:text-blue-600">
+                <ul className="mt-5 list-disc space-y-3 pl-6 marker:text-accent">
                   {s.list.map((t) => <li key={t}>{t}</li>)}
                 </ul>
               )}
             </section>
           ))}
 
-          <div className="mt-14 rounded-2xl border border-blue-200 bg-blue-50/60 p-7">
+          <div className="mt-14 rounded-2xl border border-accent/30 bg-accent/10 p-7">
             <p className="eyebrow">Next step</p>
-            <Link href={g.next[1]} className="inline-flex items-center gap-2 text-xl font-semibold text-slate-900 hover:text-blue-700">{g.next[0]} <ArrowRight className="h-5 w-5 shrink-0" /></Link>
-            <p className="mt-2 text-base">Or <Link href="/#contact" className="font-semibold text-blue-600 hover:underline">book a free chat</Link> and tell us about your business.</p>
+            <Link href={g.next[1]} className="inline-flex items-center gap-2 text-xl font-semibold text-fg hover:text-accent">{g.next[0]} <ArrowRight className="h-5 w-5 shrink-0" /></Link>
+            <p className="mt-2 text-base">Or <Link href="/#contact" className="link">book a free chat</Link> and tell us about your business.</p>
           </div>
         </div>
       </article>
 
-      <section className="border-t border-slate-200 bg-slate-50 py-20">
-        <div className="mx-auto max-w-5xl px-5">
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900">More guides</h2>
+      <section className="border-t border-white/10 bg-surface py-20">
+        <div className="mx-auto max-w-6xl px-5">
+          <h2 className="text-2xl font-bold tracking-tight text-fg">More guides</h2>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {others.map((o) => (
-              <Link key={o.slug} href={`/guides/${o.slug}`} className="group rounded-2xl border border-slate-200 bg-white p-6 transition hover:border-blue-200 hover:shadow-lg hover:shadow-blue-600/5">
-                <h3 className="font-semibold text-slate-900">{o.title}</h3>
-                <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600">Read <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" /></span>
+              <Link key={o.slug} href={`/guides/${o.slug}`} className="group card card-hover p-6">
+                <h3 className="font-semibold text-fg">{o.title}</h3>
+                <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">Read <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" /></span>
               </Link>
             ))}
           </div>

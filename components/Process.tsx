@@ -3,14 +3,14 @@ import Section from "./Section";
 
 export default function Process() {
   return (
-    <Section id="process" alt center eyebrow="How it works" title="From first call to launch" text="Clear steps and regular updates, so you always know where your project stands.">
-      <ol className="relative grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="pointer-events-none absolute top-[2.35rem] right-[12%] left-[12%] hidden h-px bg-slate-300 lg:block" aria-hidden />
+    <Section id="process" alt eyebrow="How it works" title="From first message to launch" text="Four clear steps, with regular updates, so you always know where your project stands.">
+      <ol className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
         {steps.map((s, i) => (
-          <li key={s.title} className="relative rounded-2xl border border-slate-200 bg-white p-6">
-            <span className="grid h-10 w-10 place-items-center rounded-full bg-blue-600 text-sm font-bold text-white ring-8 ring-white">{i + 1}</span>
-            <h3 className="mt-4 text-lg font-semibold text-slate-900">{s.title}</h3>
-            <p className="mt-1.5 text-sm leading-relaxed">{s.text}</p>
+          <li key={s.title} className="relative border-t border-white/15 pt-6">
+            <i className="absolute -top-px left-0 h-px w-16 bg-gradient-to-r from-cyan to-transparent" aria-hidden />
+            <span className="font-display text-gradient text-4xl font-bold" aria-hidden>0{i + 1}</span>
+            <h3 className="mt-3 text-lg font-semibold text-fg">{s.title}</h3>
+            <p className="mt-1.5 leading-relaxed">{s.text}</p>
           </li>
         ))}
       </ol>

@@ -6,3 +6,6 @@ next-env.d.ts
 .env*.local
 .DS_Store
 .claude/
+
+# Test reviews submitted while developing (see lib/reviews.ts)
+reviews.local.json

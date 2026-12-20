@@ -1,21 +1,61 @@
 @import "tailwindcss";
 
+/* Design tokens. Every page uses these names, so a colour changes in one place. */
 @theme {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #070a12;      /* page background */
+  --color-surface: #0c111d;  /* alternate section band */
+  --color-raised: #131a2b;   /* solid panels: menus, mock windows */
+  --color-line: #222b42;     /* hairline borders */
+  --color-fg: #f3f6fc;       /* headings and strong text */
+  --color-muted: #a7b1c6;    /* body text */
+  --color-dim: #8592ab;      /* captions and meta text */
+  --color-brand: #2563eb;    /* button fill */
+  --color-accent: #6aa5ff;   /* links and icons on dark */
+  --color-cyan: #38d6f5;
+  --color-gold: #f0c05a;     /* the crown; use sparingly */
 }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
 
-body { @apply bg-white text-slate-600 antialiased; }
-:focus-visible { @apply outline-2 outline-offset-2 outline-blue-600; }
+html { color-scheme: dark; }
+body { @apply bg-ink text-muted antialiased; }
+h1, h2, h3 { font-family: var(--font-display); }
+:focus-visible { @apply outline-2 outline-offset-2 outline-cyan; }
+::selection { background: #2563eb; color: #fff; }
 
 .btn {
-  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 disabled:opacity-60;
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white shadow-[inset_0_1px_0_#ffffff33,0_10px_30px_-10px_#2563eb] transition hover:bg-blue-700 disabled:opacity-60;
 }
-.btn-outline { @apply border border-slate-300 bg-white text-slate-800 shadow-none hover:bg-slate-50; }
+.btn-outline { @apply border border-white/15 bg-white/5 text-fg shadow-none hover:bg-white/10; }
+.btn-wa { @apply bg-[#25d366] text-[#04130a] shadow-[inset_0_1px_0_#ffffff55,0_10px_30px_-12px_#25d366] hover:bg-[#3ee07b]; }
+
 .input {
-  @apply w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-500 focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10;
+  @apply w-full rounded-xl border border-line bg-ink px-3.5 py-3 text-sm text-fg outline-none transition placeholder:text-dim focus:border-accent focus:ring-4 focus:ring-accent/15;
 }
-.eyebrow { @apply mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-blue-600; }
+.eyebrow { @apply mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-cyan; }
+
+/* Translucent so the same card reads on both the page background and the surface band. */
+.card { @apply rounded-2xl border border-white/10 bg-white/[0.035]; }
+.card-hover { @apply transition hover:border-accent/50 hover:bg-white/[0.06]; }
+.icon-tile { @apply grid h-11 w-11 shrink-0 place-items-center rounded-xl border border-accent/25 bg-accent/10 text-accent; }
+.link { @apply font-semibold text-accent hover:underline; }
+.text-gradient { @apply bg-gradient-to-r from-accent to-cyan bg-clip-text text-transparent; }
+
+/* Glow behind the top of every page. */
+.hero-bg {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(56rem 28rem at 12% -12%, #2563eb47, transparent 62%),
+    radial-gradient(40rem 22rem at 92% -6%, #22d3ee1c, transparent 60%);
+}
+.bg-grid {
+  background-image: linear-gradient(to right, #ffffff0a 1px, transparent 1px), linear-gradient(to bottom, #ffffff0a 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}

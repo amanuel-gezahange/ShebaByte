@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // PharmaTrack's page was removed; send its old address to the closest service page.
+  async redirects() {
+    return [{ source: "/products/:path*", destination: "/services/business-management-systems", permanent: true }];
+  },
   async headers() {
     return [
       {

@@ -33,11 +33,31 @@ Each entry in `services` (`lib/data.ts`) becomes a page at `/services/<slug>` ai
 
 Set `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` to the codes from Google Search Console and Bing Webmaster Tools, then submit `/sitemap.xml` in each.
 
+### Client reviews
+
+**How a client leaves a review**
+1. They open the website and tap **Leave a review** in the menu (on phones it is inside the ☰ menu). You can also send them `https://your-domain.com/review`, or they can tap a star on the home page or use the footer link.
+2. They pick a star rating, write their review, add their name, business and what was built for them, give a phone or email (not published) and tick the consent box. No account or password is needed.
+
+**How you approve it**
+1. Open `/admin/reviews` and sign in with `ADMIN_PASSWORD`.
+2. Check it is from a real client, then **Publish**, hide or delete it. Nothing appears on the site until you publish it.
+
+The site also tries to email you when a review arrives (this needs the Gmail variables).
+
+A message you can send a client on WhatsApp:
+
+> Hello! Thank you for working with ShebaByte. Could you take two minutes to tell us how it went, good or bad? https://your-domain.com/review
+
+**Set up once**
+1. Create a project at supabase.com.
+2. In **SQL Editor**, paste all of `supabase/reviews.sql` and run it. (A table without the role, service and contact columns runs `supabase/add-fields.sql` instead.)
+3. Add `SUPABASE_URL`, `SUPABASE_SECRET_KEY` (Project Settings → API Keys, a **secret** key) and `ADMIN_PASSWORD` (12+ characters) to `.env.local` and to Vercel. Set `NEXT_PUBLIC_SITE_URL` in Vercel too.
+
+Local development and the live site use the same database, so delete your test reviews in `/admin/reviews`.
+
 ### Guides
 Articles in `lib/guides.ts` become pages at `/guides/<slug>`, each answering one question people search for. Add an entry to publish a new guide; it appears in the guides index and sitemap automatically. Keep them factual: no invented prices or client names.
-
-### Products
-Product pages live under `app/products/<slug>/` and read their copy from `lib/data.ts` (`pharmatrack`, listed in `products`). PharmaTrack's screenshots are in `public/products/pharmatrack/` and come from the PharmaTrack repo's `public/screens/*-light.png`; copy them again after the product's UI changes.
 
 ## Deploy (Vercel)
 1. Push to GitHub and import the repo in Vercel.

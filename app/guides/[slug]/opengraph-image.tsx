@@ -11,12 +11,12 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const s = guides.find((x) => x.slug === slug);
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 90, background: "#0f172a", color: "white" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 32, color: "#94a3b8" }}>
-          <span style={{ color: "#60a5fa", fontWeight: 700 }}>ShebaByte</span><span>·</span><span>Guides</span>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 90, backgroundColor: "#070a12", backgroundImage: "linear-gradient(135deg, #12306e 0%, #070a12 55%)", color: "white" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 32, color: "#a7b1c6" }}>
+          <span style={{ color: "#f0c05a", fontWeight: 700 }}>ShebaByte</span><span>·</span><span>Guides</span>
         </div>
         <div style={{ fontSize: 64, fontWeight: 800, marginTop: 28, lineHeight: 1.1 }}>{s?.title ?? "Software development in Ethiopia"}</div>
-        <div style={{ fontSize: 28, color: "#94a3b8", marginTop: 40 }}>Plain-language guides for businesses in Ethiopia</div>
+        <div style={{ fontSize: 28, color: "#a7b1c6", marginTop: 40 }}>Plain-language guides for businesses in Ethiopia</div>
       </div>
     ),
     size,

@@ -21,24 +21,24 @@ const formatDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateStr
 export default function GuidesPage() {
   return (
     <main id="main">
-      <section className="border-b border-slate-200 bg-gradient-to-b from-blue-50/70 to-white pt-32 pb-16">
-        <div className="mx-auto max-w-5xl px-5">
-          <nav aria-label="Breadcrumb" className="text-sm text-slate-500">
-            <Link href="/" className="hover:text-slate-900">ShebaByte</Link> <span aria-hidden>/</span> <span className="text-slate-900">Guides</span>
+      <section className="hero-bg border-b border-white/10 pt-32 pb-16">
+        <div className="mx-auto max-w-6xl px-5">
+          <nav aria-label="Breadcrumb" className="text-sm text-dim">
+            <Link href="/" className="hover:text-fg">ShebaByte</Link> <span aria-hidden>/</span> <span className="text-fg">Guides</span>
           </nav>
-          <h1 className="mt-6 max-w-3xl text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">{title}</h1>
+          <h1 className="mt-6 max-w-3xl text-4xl font-bold tracking-tight text-fg sm:text-5xl">{title}</h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed">Honest, plain-language answers to the questions we hear most from businesses in Addis Ababa and across Ethiopia, before they spend money on technology.</p>
         </div>
       </section>
 
       <section className="py-20">
-        <div className="mx-auto grid max-w-5xl gap-6 px-5 md:grid-cols-2">
+        <div className="mx-auto grid max-w-6xl gap-6 px-5 md:grid-cols-2">
           {guides.map((g) => (
-            <Link key={g.slug} href={`/guides/${g.slug}`} className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-8 transition hover:border-blue-200 hover:shadow-lg hover:shadow-blue-600/5">
-              <time dateTime={g.date} className="text-xs font-semibold tracking-wide text-slate-500 uppercase">{formatDate(g.date)}</time>
-              <h2 className="mt-3 text-xl font-semibold text-slate-900">{g.title}</h2>
+            <Link key={g.slug} href={`/guides/${g.slug}`} className="group flex flex-col card card-hover p-8">
+              <time dateTime={g.date} className="text-xs font-semibold tracking-wide text-dim uppercase">{formatDate(g.date)}</time>
+              <h2 className="mt-3 text-xl font-semibold text-fg">{g.title}</h2>
               <p className="mt-2 flex-1 leading-relaxed">{g.description}</p>
-              <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600">Read the guide <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" /></span>
+              <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">Read the guide <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" /></span>
             </Link>
           ))}
         </div>

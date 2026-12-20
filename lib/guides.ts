@@ -83,7 +83,7 @@ export const guides: Guide[] = [
     title: "How to Choose Pharmacy Management Software in Ethiopia",
     description: "What pharmacy software must do for an Ethiopian pharmacy: expiry tracking, fast sales, birr pricing, owner-only profit, and the questions to ask before you buy.",
     date: "2026-12-04",
-    next: ["PharmaTrack: pharmacy management software for Ethiopia", "/products/pharmatrack"],
+    next: ["Business management systems in Ethiopia", "/services/business-management-systems"],
     intro:
       "A pharmacy loses money in ways a notebook cannot show: medicines that expire on the shelf, stock that runs out on a busy day, sales that were never written down. Pharmacy management software exists to close those gaps. But not every system fits the way a pharmacy in Ethiopia really works. Here is what to look for, and what to ask before you pay.",
     sections: [
@@ -134,7 +134,7 @@ export const guides: Guide[] = [
         h: "Try it before you pay",
         p: [
           "Never buy pharmacy software from a demonstration alone. Ask for a free trial, load a part of your real stock, and let the people who work the counter use it for a week. Their opinion matters more than the feature list.",
-          "ShebaByte builds PharmaTrack, pharmacy management software made for pharmacies in Ethiopia, with batch and expiry tracking, point of sale, daily reports and staff accounts. It runs in the browser on a phone or a computer, and it is free to try for 30 days.",
+          "ShebaByte builds inventory and point of sale systems for pharmacies and other businesses in Ethiopia, with batch and expiry tracking, daily reports and staff accounts, running in the browser on a phone or a computer.",
         ],
       },
     ],
@@ -195,7 +195,7 @@ export const guides: Guide[] = [
         h: "Ready-made or built for you",
         p: [
           "If your business is a common type, a ready-made product is usually the quickest and cheapest route. If the way you work is unusual, with several branches, special pricing rules or your own approval steps, a system built around your business will fit better and last longer.",
-          "ShebaByte does both. PharmaTrack is our ready-made system for pharmacies, and for other kinds of business we build an inventory and sales system around the way you work, for a fixed price agreed before we start.",
+          "ShebaByte builds inventory and sales systems around the way you work, for a fixed price agreed before we start.",
         ],
       },
     ],
@@ -238,7 +238,7 @@ export const guides: Guide[] = [
         h: "The middle option: a web application",
         p: [
           "There is a third choice that fits many businesses in Ethiopia well. A web application is software that runs in the browser but behaves like an app: people sign in, place orders, record sales and see reports. It works on every phone and computer, costs less than building separate apps, updates itself, and uses little data.",
-          "PharmaTrack, our pharmacy system, is built this way. A pharmacist opens it on the phone they already own, with nothing to install, and it works the same on the computer in the back office.",
+          "The business systems we build work this way. Staff open the system on the phone they already own, with nothing to install, and it works the same on the computer in the back office.",
         ],
       },
       {

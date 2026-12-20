@@ -1,130 +1,21 @@
-import {
-  Hammer, Layers, Handshake, BadgeCheck, FileText, KeyRound, Headset, Target, Wallet, ShieldCheck, LifeBuoy,
-  Boxes, ScanBarcode, BarChart3, Users, Lock, History, Database, Server, Smartphone, Building2, GraduationCap, Receipt, UserCheck,
-  Globe, Code, Store,
-  type LucideIcon,
-} from "lucide-react";
-
-export const pillars: { icon: LucideIcon; title: string; text: string }[] = [
-  { icon: Hammer, title: "Built around you", text: "Every solution is designed for the way your business actually works — not forced into a generic template." },
-  { icon: Layers, title: "Modern foundations", text: "Reliable, secure technology that is ready to grow as your business and your needs grow." },
-  { icon: Handshake, title: "Like family, for the long run", text: "We treat your business like our own and stay by your side after launch — a team that knows you and picks up the phone." },
-];
-
-export const commitments: { icon: LucideIcon; title: string; text: string }[] = [
-  { icon: Headset, title: "Friendly first chat", text: "Free, no pressure" },
-  { icon: FileText, title: "Honest pricing", text: "Clear cost upfront" },
-  { icon: KeyRound, title: "You own everything", text: "Code, design and data" },
-  { icon: BadgeCheck, title: "Support after launch", text: "We stay with you" },
-];
+import { MessagesSquare, Wallet, ShieldCheck, LifeBuoy, Smartphone, Globe, Code, Store, type LucideIcon } from "lucide-react";
 
 export const steps = [
-  { title: "Consultation", text: "We learn about your business and what you need. It's free." },
-  { title: "Proposal", text: "You receive a clear scope, timeline and fixed price." },
-  { title: "Design & build", text: "We design, build and show you progress along the way." },
-  { title: "Launch & support", text: "We launch, train your team and keep supporting you." },
+  { title: "Free first chat", text: "Tell us about your business, by WhatsApp, phone or in person. No cost, no pressure." },
+  { title: "Written proposal", text: "You receive a clear scope, a timeline and a fixed price in birr." },
+  { title: "Design & build", text: "We design and build, and show you working progress along the way." },
+  { title: "Launch & support", text: "We launch, train your team and keep supporting you afterwards." },
 ];
 
+/* The promises we make to every client. app/am/page.tsx translates these in the same order. */
 export const reasons: { icon: LucideIcon; title: string; text: string }[] = [
-  { icon: Target, title: "Built for your business", text: "Every project is tailored — no generic templates." },
-  { icon: Wallet, title: "Clear pricing", text: "A clear price before we start, explained honestly. No hidden fees." },
-  { icon: ShieldCheck, title: "You own it", text: "What we build for you — and your data — belongs to you." },
-  { icon: LifeBuoy, title: "Ongoing support", text: "Maintenance and help after launch, by phone or WhatsApp." },
+  { icon: MessagesSquare, title: "A free first conversation", text: "We listen first. You get honest advice on what you need, and what you don't, before spending anything." },
+  { icon: Wallet, title: "A fixed price, in birr", text: "The full cost is agreed in writing before we start. No hidden fees and no surprises later." },
+  { icon: ShieldCheck, title: "You own everything", text: "The code, the design and your data belong to you, and you can take them with you." },
+  { icon: LifeBuoy, title: "We stay after launch", text: "Training, fixes and changes after launch, from people who pick up the phone." },
 ];
 
-export const needs = ["A digital solution for my business", "PharmaTrack for my pharmacy or chain", "Not sure yet — let's talk", "Partnership or something else"] as const;
-
-/* ---------- Products ---------- */
-
-export type ProductScreen = "inventory" | "inventory-detail" | "pos" | "report" | "team" | "phone";
-
-export const pharmatrack = {
-  slug: "pharmatrack",
-  name: "PharmaTrack",
-  category: "Pharmacy management platform",
-  tagline: "Run your pharmacy like a business.",
-  summary:
-    "Inventory, point of sale, daily reports and staff accounts for pharmacies in Ethiopia. Every sale, every batch and every birr in one place, on any phone or computer.",
-  url: "https://pharmatracket.com",
-  signupUrl: "https://pharmatracket.com/signup",
-  demoUrl: "https://pharmatracket.com/demo",
-  pricingUrl: "https://pharmatracket.com/pricing",
-  trialDays: 30,
-  facts: [
-    { title: "Priced in birr", text: "Monthly or yearly, nothing charged automatically" },
-    { title: "National medicine list", text: "Pick a medicine instead of typing it" },
-    { title: "Phone and computer", text: "Opens in the browser, updates itself" },
-    { title: "Private to your pharmacy", text: "Owner and staff roles, every change logged" },
-  ],
-  // Most asked-for first: the stock, the counter, the money, the staff.
-  capabilities: [
-    {
-      icon: Boxes,
-      screen: "inventory-detail" as ProductScreen,
-      tag: "Inventory management",
-      title: "Stop losing stock to expiry",
-      text: "Every batch carries its expiry date. Medicines that are expired, running low or close to expiry come first, and everything else stays out of the way.",
-      points: ["Soonest-expiring batch is always sold first (FEFO)", "Warnings 90 days before anything expires", "Import opening stock from a spreadsheet"],
-      alt: "The PharmaTrack inventory screen listing the medicines that need attention first",
-    },
-    {
-      icon: ScanBarcode,
-      screen: "pos" as ProductScreen,
-      tag: "Point of sale",
-      title: "Sell fast at the counter",
-      text: "Type a few letters or scan a barcode, press Enter, record the sale. Stock comes off the right batch by itself and the receipt is ready.",
-      points: ["Sell by the tablet, strip or box", "Finds the medicine even when it is misspelled", "Refunds that put stock back or write it off"],
-      alt: "The PharmaTrack point of sale screen with two medicines in a sale and the total",
-    },
-    {
-      icon: BarChart3,
-      screen: "report" as ProductScreen,
-      tag: "Reports and analytics",
-      title: "Know your money every day",
-      text: "What the pharmacy took today, what the cash drawer should hold tonight, and what it actually earned after cost.",
-      points: ["Takings by payment method: cash, Telebirr, CBE Birr, transfer", "Profit and margin, visible to owners only", "Best sellers and busiest hours, for any past day"],
-      alt: "The PharmaTrack sales summary screen with the day's total and best sellers",
-    },
-    {
-      icon: Users,
-      screen: "team" as ProductScreen,
-      tag: "Staff management",
-      title: "Stay in control of your team",
-      text: "Give each person their own login. Staff sell and receive stock; cost prices and profit stay with the owner.",
-      points: ["Owner and staff roles, unlimited accounts", "Every edit recorded: who, when, from what to what, and why", "Remove someone and their access ends at once"],
-      alt: "The PharmaTrack staff management screen listing the pharmacy's team and their roles",
-    },
-  ],
-  trust: [
-    { icon: Lock, title: "Isolated by the database", text: "Row-level security limits every query to the signed-in pharmacy. No pharmacy can ever see another's data, even by mistake in application code." },
-    { icon: ShieldCheck, title: "Roles enforced server-side", text: "Owner and staff permissions are checked in the database, not just hidden in the interface." },
-    { icon: History, title: "Complete audit trail", text: "Changes to medicines and batches are recorded with who, when, before and after, and the reason." },
-    { icon: Database, title: "Transaction-safe stock", text: "Sales and refunds run as single database transactions. Two cashiers can't oversell the same stock, and a return can't be counted twice." },
-    { icon: Server, title: "Backed up daily", text: "Hosted on managed infrastructure with daily database backups. Your data stays yours, even if you stop paying." },
-    { icon: Smartphone, title: "Nothing to install", text: "Works in the browser on any phone, tablet or computer. Updates ship automatically; there is no software to maintain on site." },
-  ],
-  enterprise: [
-    { icon: Building2, title: "Pharmacy chains and wholesalers", text: "Custom plans for organisations with several branches, priced per site." },
-    { icon: GraduationCap, title: "Set-up and training included", text: "We load your opening stock and train your staff, on site or remotely." },
-    { icon: UserCheck, title: "A named contact person", text: "One person who knows your business and picks up the phone." },
-    { icon: Receipt, title: "Invoice and bank-transfer payment", text: "Procurement-friendly billing, monthly or yearly, with proper invoices." },
-  ],
-  steps: [
-    { title: "Create your account", text: "Sign up, name your pharmacy and invite your staff. It takes about two minutes." },
-    { title: "Add your stock", text: "Import a spreadsheet, or pick medicines from the national list and enter what is on the shelf." },
-    { title: "Start selling", text: "Open Point of sale on any phone or computer. Your reports fill in by themselves." },
-  ],
-  faqs: [
-    { q: "Do I need a computer?", a: "No. PharmaTrack works on any phone, tablet or computer with a browser." },
-    { q: "Can my staff see my profit?", a: "No. Cost prices and profit are visible to owners only." },
-    { q: "Is my data safe?", a: "Each pharmacy's data is kept separate from every other pharmacy's at the database level, every change is logged, and the database is backed up every day." },
-    { q: "Can I use a barcode scanner?", a: "Yes. Any USB or Bluetooth barcode scanner works, or you can scan with your phone's camera." },
-    { q: "What happens when the free trial ends?", a: "You choose a plan. If you are not ready, your data stays safe and you can still view it." },
-    { q: "We have several branches. Can you help?", a: "Yes. Talk to us about an Enterprise plan: we set up each branch, train the staff and give you a named contact person." },
-  ],
-};
-
-export const products = [pharmatrack];
+export const needs = ["A website", "Custom software or a business system", "A mobile app", "Not sure yet — let's talk"] as const;
 
 export const site = {
   name: "ShebaByte",
@@ -138,7 +29,7 @@ export const site = {
   keywords: [
     "software development company in Ethiopia", "software company in Addis Ababa", "website development Ethiopia", "web design Ethiopia",
     "custom software Ethiopia", "mobile app development Ethiopia", "POS system Ethiopia", "inventory management software Ethiopia",
-    "pharmacy management software Ethiopia", "IT company Ethiopia", "ShebaByte",
+    "IT company Ethiopia", "ShebaByte",
   ],
   areas: ["Addis Ababa", "Ethiopia"],
 };
@@ -220,28 +111,29 @@ export const services: Service[] = [
     slug: "business-management-systems",
     icon: Store,
     name: "Business management systems",
-    title: "Inventory, POS & Business Management Systems in Ethiopia",
-    description: "Inventory, point of sale and business management systems for Ethiopian shops, pharmacies and distributors. Know your stock and your money every day.",
-    summary: "Inventory, point of sale and reporting systems, so you know your stock and your money every day.",
+    title: "Business Management Systems in Ethiopia",
+    description: "Business management systems for Ethiopian companies: sales, customers, staff, records and reports in one place, on any phone or computer. Fixed price upfront.",
+    summary: "One system for the daily running of your business: your sales, customers, staff, records and reports in one place.",
     intro: [
-      "If you cannot say what is on your shelves, what sold today and what you earned after cost, the business is running on guesswork. ShebaByte builds inventory, point of sale and management systems for businesses in Ethiopia that keep stock, sales and money in one place.",
-      "This is work we know well. Our own product, PharmaTrack, runs inventory, sales and daily reports for pharmacies in Ethiopia, and we bring the same foundations to systems we build for other kinds of business.",
+      "Most businesses run on a mix of notebooks, spreadsheets, phone calls and memory. It works until the business grows, and then nobody is sure which number is the right one. ShebaByte builds business management systems for companies in Ethiopia that bring the daily work into one place, so the owner and the team see the same, up-to-date picture.",
+      "Every business is run differently, so we do not start from a fixed product. We learn how your work actually moves, from the first customer contact to the money in the bank, and build the system around the parts that matter most to you.",
     ],
     includes: [
-      { title: "Inventory and stock control", text: "Every item, batch and quantity in one place, with warnings when stock runs low or gets close to expiry." },
-      { title: "Point of sale", text: "Record a sale in seconds, by search or barcode. Stock comes off by itself and the receipt is ready." },
-      { title: "Daily sales reports", text: "What you took today by payment method, what the cash drawer should hold, and what you earned after cost." },
-      { title: "Staff accounts", text: "A login for each person, with owner-only access to cost prices and profit, and a record of who changed what." },
-      { title: "Phone and computer", text: "Works in the browser on the devices you already own. No special hardware to buy." },
-      { title: "Set-up and training", text: "We load your opening stock, train your staff and stay with you after launch." },
+      { title: "The parts your business needs", text: "Sales, customers, orders, bookings, staff, payments, stock or documents: we build the parts you use and leave out the ones you do not." },
+      { title: "One place for your records", text: "Information is entered once and found by everyone who needs it, instead of living in separate notebooks and files." },
+      { title: "Reports for the owner", text: "The figures you need to run the business, up to date, without anyone compiling them by hand." },
+      { title: "Staff accounts and roles", text: "A login for each person, with sensitive information kept to the people who should see it, and a record of who changed what." },
+      { title: "Phone and computer", text: "Works in the browser on the devices you already own, from the office or from anywhere." },
+      { title: "Set-up and training", text: "We move your existing records in, train your staff and stay with you after launch." },
     ],
-    goodFor: ["Pharmacies and drug stores", "Retail shops and supermarkets", "Wholesalers and distributors", "Businesses with several branches", "Any business that counts stock by hand"],
+    goodFor: ["Shops, wholesalers and distributors", "Clinics, pharmacies and schools", "Hotels, restaurants and service businesses", "Businesses with several branches", "Any business that has outgrown paper and spreadsheets"],
     faqs: [
-      { q: "Do you have a ready-made system, or do you build from scratch?", a: "Both. For pharmacies, PharmaTrack is ready to use today with a free trial. For other businesses we build a system around the way you work." },
-      { q: "Do we need to buy special hardware?", a: "No. The systems we build work in the browser on ordinary phones, tablets and computers. A barcode scanner is optional." },
-      { q: "Can staff see our profit and cost prices?", a: "Only if you allow it. Owners and staff have separate roles, and sensitive numbers stay with the owner." },
-      { q: "Can you move our existing stock list into the new system?", a: "Yes. We can import your stock from a spreadsheet so you do not start from an empty system." },
-      { q: "How is it priced?", a: "Clearly and in birr. PharmaTrack has monthly and yearly plans; a custom system gets a fixed price agreed before we start." },
+      { q: "What can a business management system include?", a: "Whatever your business runs on: sales, customers, orders, bookings, staff, payments, stock, documents and reports. We agree with you which parts to build first." },
+      { q: "Do you have a ready-made system, or do you build from scratch?", a: "We build the system around the way you work, using foundations we have already built, so you are not paying for everything from zero." },
+      { q: "Do we need to buy special hardware?", a: "No. The systems we build work in the browser on ordinary phones, tablets and computers." },
+      { q: "Can you move our existing records into the new system?", a: "Yes. We can import your records from spreadsheets so you do not start from an empty system." },
+      { q: "Can we start small and add more later?", a: "Yes. Many businesses start with the part that causes the most trouble today and add others once the team is comfortable." },
+      { q: "How is it priced?", a: "Clearly and in birr: a fixed price agreed in writing before we start, so you know the full cost upfront." },
     ],
   },
   {
@@ -275,7 +167,7 @@ export const services: Service[] = [
 ];
 
 export const faqs = [
-  { q: "What does ShebaByte do?", a: "ShebaByte is a software development company in Ethiopia. We build websites, custom software, inventory and point of sale systems, and mobile apps for businesses, and we run our own product, PharmaTrack, for pharmacies." },
+  { q: "What does ShebaByte do?", a: "ShebaByte is a software development company in Ethiopia. We build websites, custom software, business management systems and mobile apps for businesses." },
   { q: "Where are you based, and who do you work with?", a: "We are based in Ethiopia and work with businesses in Addis Ababa and across the country: in person where we can, and by phone, WhatsApp and video call everywhere else." },
   { q: "How much does a project cost?", a: "It depends on the size and features. After a free chat we send a clear, fixed price in birr so you know exactly what to expect." },
   { q: "How long will it take?", a: "It depends on the scope. We agree on a clear timeline before starting and keep you updated along the way." },
