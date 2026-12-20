@@ -29,9 +29,9 @@ export const site = {
   keywords: [
     "software development company in Ethiopia", "software company in Addis Ababa", "website development Ethiopia", "web design Ethiopia",
     "custom software Ethiopia", "mobile app development Ethiopia", "POS system Ethiopia", "inventory management software Ethiopia",
-    "IT company Ethiopia", "ShebaByte",
+    "IT company Ethiopia", "school management system Ethiopia", "restaurant POS Ethiopia", "ShebaByte",
   ],
-  areas: ["Addis Ababa", "Ethiopia"],
+  areas: ["Addis Ababa", "Adama", "Hawassa", "Bahir Dar", "Dire Dawa", "Ethiopia"],
 };
 
 /* ---------- Services ----------

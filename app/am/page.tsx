@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Noto_Sans_Ethiopic } from "next/font/google";
 import { ArrowRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { contact, reasons, services } from "@/lib/data";
+import { guides } from "@/lib/guides";
+import { ethiopic } from "@/lib/fonts";
 import { JsonLd, breadcrumbLd } from "@/lib/seo";
 
-// Amharic summary of the site, for people who search in Amharic. The site fonts have no Ethiopic letters, so this page loads its own
-// and uses it for headings too (that is what [--font-display:inherit] does).
-const ethiopic = Noto_Sans_Ethiopic({ subsets: ["ethiopic", "latin"], display: "swap" });
+// Amharic summary of the site, for people who search in Amharic. The site fonts have no Ethiopic letters, so this page uses
+// the Ethiopic font for headings too (that is what [--font-display:inherit] does).
+const amGuides = guides.filter((g) => g.lang === "am");
 
 const title = "ሶፍትዌር እና ድረ-ገጽ ልማት በኢትዮጵያ — ShebaByte";
 const description = "ShebaByte በኢትዮጵያ የሚገኝ የሶፍትዌር ልማት ኩባንያ ነው። ድረ-ገጽ፣ ሶፍትዌር፣ የንግድ አስተዳደር ሥርዓት እንዲሁም የሞባይል መተግበሪያ እንሠራለን።";
@@ -96,8 +97,26 @@ export default function AmharicPage() {
         </div>
       </section>
 
+      {/* Guides */}
+      {amGuides.length > 0 && (
+        <section className="py-20">
+          <div className="mx-auto max-w-6xl px-5">
+            <h2 className="text-3xl font-bold text-fg">ጠቃሚ መመሪያዎች</h2>
+            <div className="mt-10 grid gap-6 sm:grid-cols-2">
+              {amGuides.map((g) => (
+                <Link key={g.slug} href={`/guides/${g.slug}`} className="group flex flex-col card card-hover p-8">
+                  <h3 className="text-xl font-semibold text-fg">{g.title}</h3>
+                  <p className="mt-2 flex-1 leading-loose">{g.description}</p>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">መመሪያውን ያንብቡ <ArrowRight className="h-4 w-4" /></span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Contact */}
-      <section id="contact" className="scroll-mt-16 py-20">
+      <section id="contact" className="scroll-mt-16 border-t border-white/10 py-20">
         <div className="mx-auto max-w-6xl px-5">
           <h2 className="text-3xl font-bold text-fg">ያግኙን</h2>
           <p className="mt-4 max-w-2xl text-lg leading-loose">ስለ ንግድዎ እና ማሳካት ስለሚፈልጉት ነገር ይንገሩን። እያንዳንዱን መልእክት ራሳችን እናነባለን፤ በአንድ የሥራ ቀን ውስጥ ምላሽ እንሰጣለን።</p>

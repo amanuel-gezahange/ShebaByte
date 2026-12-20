@@ -34,7 +34,7 @@ export default async function ServicePage({ params }: Props) {
   const s = services.find((x) => x.slug === slug);
   if (!s) notFound();
   const others = services.filter((x) => x.slug !== s.slug);
-  const guide = guides.find((g) => g.service === s.slug);
+  const related = guides.filter((g) => g.service === s.slug);
 
   return (
     <main id="main">
@@ -96,10 +96,13 @@ export default async function ServicePage({ params }: Props) {
       {/* FAQ */}
       <Section id="faq" alt center eyebrow="FAQ" title={`${s.name}: common questions`}>
         <FaqList faqs={s.faqs} />
-        {guide && (
-          <p className="mx-auto mt-10 max-w-3xl text-left text-lg">
-            Want to read more first? <Link href={`/guides/${guide.slug}`} className="link">{guide.title} <ArrowRight className="inline h-4 w-4" /></Link>
-          </p>
+        {related.length > 0 && (
+          <div className="mx-auto mt-12 max-w-3xl text-left">
+            <h3 className="text-lg font-semibold text-fg">Want to read more first?</h3>
+            <ul className="mt-3 space-y-2 text-lg">
+              {related.map((g) => <li key={g.slug}><Link href={`/guides/${g.slug}`} className="link">{g.title} <ArrowRight className="inline h-4 w-4" aria-hidden /></Link></li>)}
+            </ul>
+          </div>
         )}
       </Section>
 

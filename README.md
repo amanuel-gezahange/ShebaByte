@@ -59,6 +59,11 @@ Local development and the live site use the same database, so delete your test r
 ### Guides
 Articles in `lib/guides.ts` become pages at `/guides/<slug>`, each answering one question people search for. Add an entry to publish a new guide; it appears in the guides index and sitemap automatically. Keep them factual: no invented prices or client names.
 
+Set `lang: "am"` on a guide written in Amharic: it is listed under "በአማርኛ" and on `/am`, and shown in an Ethiopic font. If it translates an English guide, set `twin` on both.
+
+### City pages
+Each entry in `lib/locations.ts` becomes a page at `/locations/<slug>` for people who search "software company in <city>", and is added to the footer and sitemap. Write text that is true and particular to that city. Do not copy one city's text to another, because search engines treat near-identical city pages as spam.
+
 ## Deploy (Vercel)
 1. Push to GitHub and import the repo in Vercel.
 2. Add the environment variables above in Project → Settings → Environment Variables.

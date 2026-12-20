@@ -1,4 +1,5 @@
 import { contact, services, site } from "@/lib/data";
+import { locations } from "@/lib/locations";
 
 /** Structured data (schema.org) that tells search engines who ShebaByte is, where it works and what it offers. */
 
@@ -10,7 +11,7 @@ export function JsonLd({ data }: { data: object }) {
 }
 
 const areaServed = [
-  { "@type": "City", name: "Addis Ababa" },
+  ...locations.map((l) => ({ "@type": "City", name: l.name })),
   { "@type": "Country", name: "Ethiopia" },
 ];
 
@@ -30,7 +31,7 @@ export const siteLd = {
       telephone: contact.phones[0].replace(/\s/g, ""),
       address: { "@type": "PostalAddress", streetAddress: "Gelan, Sidama, Awash", addressCountry: "ET" },
       areaServed,
-      knowsAbout: ["Software development", "Website development", "Web design", "Mobile app development", "Inventory management software", "Point of sale systems"],
+      knowsAbout: ["Software development", "Website development", "Web design", "Mobile app development", "Business management systems", "Inventory management software", "Point of sale systems", "School management systems"],
       contactPoint: { "@type": "ContactPoint", contactType: "sales", telephone: contact.phones[0].replace(/\s/g, ""), email: contact.email, areaServed: "ET", availableLanguage: ["English", "Amharic"] },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
@@ -67,14 +68,26 @@ export const serviceLd = (s: { title: string; description: string; slug: string 
   areaServed,
 });
 
-export const articleLd = (g: { title: string; description: string; slug: string; date: string }) => ({
+/** A city page: the same services, offered to businesses in one city. */
+export const locationLd = (l: { name: string; title: string; description: string; slug: string }) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: l.title,
+  serviceType: "Software and website development",
+  description: l.description,
+  url: `${site.url}/locations/${l.slug}`,
+  provider: { "@id": ORG_ID },
+  areaServed: { "@type": "City", name: l.name },
+});
+
+export const articleLd = (g: { title: string; description: string; slug: string; date: string; lang?: string }) => ({
   "@context": "https://schema.org",
   "@type": "Article",
   headline: g.title,
   description: g.description,
   datePublished: g.date,
   dateModified: g.date,
-  inLanguage: "en",
+  inLanguage: g.lang ?? "en",
   image: `${site.url}/guides/${g.slug}/opengraph-image`,
   mainEntityOfPage: `${site.url}/guides/${g.slug}`,
   author: { "@id": ORG_ID },

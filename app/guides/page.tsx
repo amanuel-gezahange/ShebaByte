@@ -2,11 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { guides } from "@/lib/guides";
+import { ethiopic } from "@/lib/fonts";
 import { JsonLd, breadcrumbLd } from "@/lib/seo";
 import CTA from "@/components/CTA";
 
 const title = "Guides for Business Owners in Ethiopia";
-const description = "Plain-language guides from ShebaByte on websites, software, POS and inventory systems, and pharmacy software for businesses in Ethiopia.";
+const description = "Plain-language guides from ShebaByte on websites, apps, online payments, POS and management systems, and being found on Google, for businesses in Ethiopia.";
+
+const english = guides.filter((g) => !g.lang);
+const amharic = guides.filter((g) => g.lang === "am");
 
 export const metadata: Metadata = {
   title,
@@ -33,7 +37,7 @@ export default function GuidesPage() {
 
       <section className="py-20">
         <div className="mx-auto grid max-w-6xl gap-6 px-5 md:grid-cols-2">
-          {guides.map((g) => (
+          {english.map((g) => (
             <Link key={g.slug} href={`/guides/${g.slug}`} className="group flex flex-col card card-hover p-8">
               <time dateTime={g.date} className="text-xs font-semibold tracking-wide text-dim uppercase">{formatDate(g.date)}</time>
               <h2 className="mt-3 text-xl font-semibold text-fg">{g.title}</h2>
@@ -44,7 +48,24 @@ export default function GuidesPage() {
         </div>
       </section>
 
-      <div className="pb-24"><CTA /></div>
+      {amharic.length > 0 && (
+        <section lang="am" className={`border-t border-white/10 bg-surface py-20 [--font-display:inherit] ${ethiopic.className}`}>
+          <div className="mx-auto max-w-6xl px-5">
+            <h2 className="text-3xl font-bold text-fg">በአማርኛ</h2>
+            <div className="mt-10 grid gap-6 md:grid-cols-2">
+              {amharic.map((g) => (
+                <Link key={g.slug} href={`/guides/${g.slug}`} className="group flex flex-col card card-hover p-8">
+                  <h3 className="text-xl font-semibold text-fg">{g.title}</h3>
+                  <p className="mt-2 flex-1 leading-loose">{g.description}</p>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">መመሪያውን ያንብቡ <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" /></span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <div className="py-24"><CTA /></div>
       <JsonLd data={breadcrumbLd([["Home", "/"], ["Guides", "/guides"]])} />
     </main>
   );

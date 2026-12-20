@@ -2,16 +2,18 @@ import Link from "next/link";
 import Logo from "./Logo";
 import LinkedInIcon from "./LinkedInIcon";
 import { contact, services } from "@/lib/data";
+import { locations } from "@/lib/locations";
 
 const cols = [
   { h: "Services", l: services.map((s) => [s.name, `/services/${s.slug}`]) },
+  { h: "Where we work", l: locations.map((l) => [l.name, `/locations/${l.slug}`]) },
   { h: "Company", l: [["How it works", "/#process"], ["Why us", "/#why"], ["Guides", "/guides"], ["FAQ", "/#faq"], ["Contact", "/#contact"], ["Reviews", "/reviews"], ["Leave a review", "/review"], ["አማርኛ", "/am"]] },
 ];
 
 export default function Footer() {
   return (
     <footer className="border-t border-white/10 bg-surface text-sm text-muted">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_1.3fr_1fr_1.3fr]">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1.3fr_0.9fr_1fr_1.3fr]">
         <div><Logo /><p className="mt-4 max-w-xs leading-relaxed">Your business is our business. A software development company in Ethiopia, building technology with care.</p></div>
         {cols.map((c) => (
           <div key={c.h}>

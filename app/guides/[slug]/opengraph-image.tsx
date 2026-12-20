@@ -15,7 +15,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
         <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 32, color: "#a7b1c6" }}>
           <span style={{ color: "#f0c05a", fontWeight: 700 }}>ShebaByte</span><span>·</span><span>Guides</span>
         </div>
-        <div style={{ fontSize: 64, fontWeight: 800, marginTop: 28, lineHeight: 1.1 }}>{s?.title ?? "Software development in Ethiopia"}</div>
+        <div style={{ fontSize: 64, fontWeight: 800, marginTop: 28, lineHeight: 1.1 }}>{s?.ogTitle ?? s?.title ?? "Software development in Ethiopia"}</div>
         <div style={{ fontSize: 28, color: "#a7b1c6", marginTop: 40 }}>Plain-language guides for businesses in Ethiopia</div>
       </div>
     ),
