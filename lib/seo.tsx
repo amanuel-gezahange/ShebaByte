@@ -29,7 +29,7 @@ export const siteLd = {
       description: site.description,
       email: contact.email,
       telephone: contact.phones[0].replace(/\s/g, ""),
-      address: { "@type": "PostalAddress", streetAddress: "Gelan, Sidama, Awash", addressCountry: "ET" },
+      address: { "@type": "PostalAddress", streetAddress: "Saris, Adey Ababa", addressLocality: "Addis Ababa", addressCountry: "ET" },
       areaServed,
       knowsAbout: ["Software development", "Website development", "Web design", "Mobile app development", "Business management systems", "Inventory management software", "Point of sale systems", "School management systems"],
       contactPoint: { "@type": "ContactPoint", contactType: "sales", telephone: contact.phones[0].replace(/\s/g, ""), email: contact.email, areaServed: "ET", availableLanguage: ["English", "Amharic"] },

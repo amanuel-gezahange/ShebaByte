@@ -2,7 +2,7 @@
 
 Company website for **ShebaByte** — a technology company building software and digital solutions for businesses.
 
-📍 Gelan, Sidama, Awash, Ethiopia · 📞 +251 940 263 748 · ✉️ shebabyte@gmail.com
+📍 Saris, Adey Ababa, Addis Ababa, Ethiopia · 📞 +251 940 263 748 · ✉️ shebabyte@gmail.com
 
 **Stack:** Next.js (App Router) · React 19 · TypeScript · Tailwind CSS v4
 

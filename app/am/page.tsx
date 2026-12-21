@@ -124,7 +124,7 @@ export default function AmharicPage() {
             <li className="flex gap-4"><Phone className="mt-1 h-5 w-5 shrink-0 text-accent" aria-hidden /><div><b className="block text-fg">ስልክ</b>{contact.phones.map((p) => <a key={p} href={`tel:${p.replace(/\s/g, "")}`} className="block py-0.5 hover:text-fg">{p}</a>)}</div></li>
             <li className="flex gap-4"><MessageCircle className="mt-1 h-5 w-5 shrink-0 text-accent" aria-hidden /><div><b className="block text-fg">ዋትስአፕ</b><a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="inline-block py-0.5 hover:text-fg">በዋትስአፕ ይጻፉልን</a></div></li>
             <li className="flex gap-4"><Mail className="mt-1 h-5 w-5 shrink-0 text-accent" aria-hidden /><div><b className="block text-fg">ኢሜይል</b><a href={`mailto:${contact.email}`} className="inline-block py-0.5 hover:text-fg">{contact.email}</a></div></li>
-            <li className="flex gap-4"><MapPin className="mt-1 h-5 w-5 shrink-0 text-accent" aria-hidden /><div><b className="block text-fg">አድራሻ</b>ገላን፣ ሲዳማ አዋሽ — ኢትዮጵያ</div></li>
+            <li className="flex gap-4"><MapPin className="mt-1 h-5 w-5 shrink-0 text-accent" aria-hidden /><div><b className="block text-fg">አድራሻ</b>ሳሪስ፣ አደይ አበባ፣ አዲስ አበባ — ኢትዮጵያ</div></li>
           </ul>
           <Link href="/#contact" className="btn mt-10 !px-6 !py-3">መልእክት ይላኩልን <ArrowRight className="h-4 w-4" /></Link>
         </div>

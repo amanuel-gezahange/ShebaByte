@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     google: process.env.GOOGLE_SITE_VERIFICATION,
     other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined,
   },
-  other: { "geo.region": "ET", "geo.placename": "Gelan, Ethiopia" },
+  other: { "geo.region": "ET", "geo.placename": "Addis Ababa, Ethiopia" },
 };
 
 export const viewport: Viewport = { themeColor: "#070a12", colorScheme: "dark" };

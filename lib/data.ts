@@ -177,7 +177,7 @@ export const faqs = [
 ];
 
 export const contact = {
-  address: "Gelan, Sidama, Awash — Ethiopia",
+  address: "Saris, Adey Ababa, Addis Ababa — Ethiopia",
   phones: ["+251 940 263 748"],
   email: "shebabyte@gmail.com",
   whatsapp: "https://wa.me/251940263748",

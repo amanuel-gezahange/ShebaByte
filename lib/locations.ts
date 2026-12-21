@@ -25,7 +25,7 @@ export const locations: Location[] = [
     description: "ShebaByte builds websites, custom software, business systems and mobile apps for businesses in Addis Ababa. Fixed price in birr and a free first chat.",
     intro: [
       "Addis Ababa is where most Ethiopian business is done, and where it is hardest to stand out. Whether you run a shop in Merkato, a clinic in Bole or an office in Kazanchis, your customers now check their phone before they decide who to call. ShebaByte builds the websites and software that help businesses in Addis Ababa get found, look professional and keep their daily work under control.",
-      "We are based in Gelan, in the Addis Ababa area, so we can meet you face to face, see how your team works today and train your staff in person.",
+      "We are based in Saris, Addis Ababa, so we can meet you face to face, see how your team works today and train your staff in person.",
     ],
     sectors: [
       { title: "Shops, importers and wholesalers", text: "Sales, stock and customer accounts in one system, and a website where buyers can see what you supply." },
@@ -41,7 +41,7 @@ export const locations: Location[] = [
       "While we build, you see working progress regularly. When it is ready we train your staff on site and stay available afterwards by phone and WhatsApp.",
     ],
     faqs: [
-      { q: "Can we meet in person in Addis Ababa?", a: "Yes. We are based in Gelan, in the Addis Ababa area, and we are glad to meet at your office so we can see how your business works." },
+      { q: "Can we meet in person in Addis Ababa?", a: "Yes. We are based in Saris, Addis Ababa, and we are glad to meet at your office so we can see how your business works." },
       { q: "Which parts of Addis Ababa do you work in?", a: "All of them. We work with businesses across the city and the surrounding towns, and with the rest of the country by phone, WhatsApp and video call." },
       { q: "How much does a website cost in Addis Ababa?", a: "It depends on the number of pages and what the site has to do. After a free first chat we send one fixed price in birr, with the yearly costs listed separately." },
       { q: "Do you only work with large companies?", a: "No. We work with small and medium-sized businesses as well as larger ones. We help you start with what you need now and add more when the business grows." },
@@ -71,7 +71,7 @@ export const locations: Location[] = [
       "The systems we build run in the browser on phones and computers you already own, so there is nothing to install on site. Training and support continue by phone, WhatsApp and video call.",
     ],
     faqs: [
-      { q: "Do you have an office in Adama?", a: "No. We are based in Gelan, in the Addis Ababa area, which is a short journey from Adama. We meet in person where we can and work by phone, WhatsApp and video call the rest of the time." },
+      { q: "Do you have an office in Adama?", a: "No. We are based in Saris, Addis Ababa, which is a short journey from Adama. We meet in person where we can and work by phone, WhatsApp and video call the rest of the time." },
       { q: "Can a hotel in Adama take bookings through its own website?", a: "Yes. We can build a website where guests and conference organisers see your rooms and halls and send a booking request straight to your phone or email." },
       { q: "Will the system work if our internet is slow?", a: "We build light systems that use little data and work on ordinary phones. We will also agree with you what to do when the connection drops." },
       { q: "How is the price decided?", a: "By the work involved. After a free chat we write down what will be built and give you one fixed price in birr." },
@@ -101,7 +101,7 @@ export const locations: Location[] = [
       "We show you working progress as we build, train your staff by video call or in person where we can, and remain available by phone and WhatsApp after launch.",
     ],
     faqs: [
-      { q: "Are you based in Hawassa?", a: "No. We are based in Gelan, in the Addis Ababa area, and we work with businesses in Hawassa by phone, WhatsApp and video call, and in person where we can." },
+      { q: "Are you based in Hawassa?", a: "No. We are based in Saris, Addis Ababa, and we work with businesses in Hawassa by phone, WhatsApp and video call, and in person where we can." },
       { q: "Can visitors book our hotel through the website?", a: "Yes. We can build a website where guests see rooms and send a booking request that reaches you at once. Online payment can be added when you are ready." },
       { q: "Can the website be in more than one language?", a: "Yes. We build websites in English and Amharic, and can add other languages your guests or customers read." },
       { q: "Do we need to buy computers?", a: "No. The systems we build work in the browser on the phones, tablets and computers you already have." },
@@ -161,7 +161,7 @@ export const locations: Location[] = [
       "The system runs in the browser, so your team in Dire Dawa, a branch elsewhere and an owner who is travelling all see the same figures. We train your staff and support you by phone and WhatsApp.",
     ],
     faqs: [
-      { q: "Do you work with businesses in Dire Dawa?", a: "Yes. We are based in Gelan, in the Addis Ababa area, and work with businesses in Dire Dawa by phone, WhatsApp and video call, and in person where we can." },
+      { q: "Do you work with businesses in Dire Dawa?", a: "Yes. We are based in Saris, Addis Ababa, and work with businesses in Dire Dawa by phone, WhatsApp and video call, and in person where we can." },
       { q: "Can one system cover several warehouses or branches?", a: "Yes. We build systems where each location records its own stock and sales and the owner sees everything together." },
       { q: "Can you move our records from spreadsheets?", a: "Yes. We import your existing customers, items and balances so you do not start from an empty system." },
       { q: "How do we pay?", a: "The price is fixed in birr and agreed in writing before we start, so you know the full cost upfront." },
