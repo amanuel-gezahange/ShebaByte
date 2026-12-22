@@ -268,6 +268,7 @@ export const guides: Guide[] = [
     title: "How Much Does a Mobile App Cost in Ethiopia?",
     description: "What decides the price of a mobile app in Ethiopia, the costs that continue after launch, and how to keep the first version small enough to afford.",
     date: "2026-12-20",
+    twin: "am-mobile-app-cost-ethiopia",
     service: "mobile-app-development",
     next: ["Mobile app development in Ethiopia", "/services/mobile-app-development"],
     intro:
@@ -337,6 +338,7 @@ export const guides: Guide[] = [
     title: "How to Choose a Software Development Company in Ethiopia",
     description: "What to check before you hire a software company in Ethiopia: past work, ownership, price, support, and the warning signs that a project will go wrong.",
     date: "2026-12-20",
+    twin: "am-choose-software-company-ethiopia",
     service: "custom-software-development",
     next: ["Custom software development in Ethiopia", "/services/custom-software-development"],
     intro:
@@ -819,6 +821,379 @@ export const guides: Guide[] = [
     ],
   },
 
+  {
+    slug: "custom-software-cost-ethiopia",
+    title: "How Much Does Custom Software Cost in Ethiopia?",
+    description: "What decides the price of custom software in Ethiopia, the costs that continue after launch, and how to get a quote you can trust before you commit.",
+    date: "2026-12-21",
+    service: "custom-software-development",
+    next: ["Custom software development in Ethiopia", "/services/custom-software-development"],
+    intro:
+      "Custom software has no price list, because no two systems are the same. A booking tool for one clinic and a stock system for a distributor with ten branches are both \"custom software\", and one is many times the work of the other. What you can do is understand what the price is made of, so that a quote makes sense when you read it and you can tell a fair one from a careless one.",
+    sections: [
+      {
+        h: "What decides the price",
+        p: ["Software is priced by the work it takes to design, build and test. These are the things that add work:"],
+        list: [
+          "How many different jobs the system does. Recording sales is one job. Sales, stock, purchasing, staff and accounts are five.",
+          "How many kinds of user there are. An owner, a cashier and a storekeeper each need their own screens and their own permissions.",
+          "Rules that are special to your business. Discounts, approvals, commissions and credit limits all have to be understood and built one by one.",
+          "Connections to other systems. Payments, SMS, accounting software or a machine on the shop floor each take time to connect and test.",
+          "Existing records. Moving years of customers and stock from notebooks and spreadsheets into the new system is real work.",
+          "Reports. Every report the owner wants has to be designed, calculated and checked against real numbers.",
+          "Branches and weak connections. A system that must keep working in several places, or when the internet drops, is harder to build.",
+        ],
+      },
+      {
+        h: "Fixed price or paid by the hour",
+        p: [
+          "There are two common ways to charge. With a fixed price, the work is written down first and one total is agreed. With time-based charging, you pay for the hours or months the team works, and the total is known only at the end.",
+          "A fixed price protects you from surprises, but it needs a clear written scope, because anything outside it is a new cost. Time-based charging is more flexible when nobody yet knows exactly what is needed, but it puts the risk on you. For a first project with a new company, a fixed price for a clearly described piece of work is usually the safer choice.",
+        ],
+      },
+      {
+        h: "The costs after launch",
+        list: [
+          "Hosting. The server that runs the system and stores your data is paid for every month.",
+          "Backups and security updates. Someone has to keep the system safe and make sure the backups really work.",
+          "Support. Staff will have questions and things will occasionally break. Know who answers and what it costs.",
+          "Changes. Your business will change, and the software has to follow. Budget something for improvements every year.",
+        ],
+      },
+      {
+        h: "Why quotes for the same project differ so much",
+        p: [
+          "When three companies give three very different prices, they have usually imagined three different systems. One has included training, data transfer and a year of support. Another has priced only the screens you mentioned in the meeting. Before comparing totals, compare what is inside each quote, line by line.",
+          "A very low quote often means something important has been left out, and you will pay for it later as an extra, or the work will stop when the money runs out.",
+        ],
+      },
+      {
+        h: "How to keep the cost down",
+        list: [
+          "Start with the one part of the business that causes the most trouble today, and add the rest later.",
+          "Write down how the work is done now, step by step, before the first meeting. It saves the developer's time, which is what you pay for.",
+          "Leave out features you would only use once a year.",
+          "Use the phones and computers you already own. A system that runs in the browser needs no special hardware.",
+          "Choose one person in your business to answer the developer's questions quickly. Slow answers make projects long, and long projects cost more.",
+        ],
+      },
+      {
+        h: "What a good quote contains",
+        list: [
+          "A list of what will be built, in words you understand.",
+          "What is not included.",
+          "The total price, and when each payment is due.",
+          "A timeline with points where you see working software.",
+          "The running costs after launch, listed separately.",
+          "A sentence that says the code and the data belong to you.",
+        ],
+      },
+      {
+        h: "How ShebaByte prices custom software",
+        p: [
+          "The first conversation is free. We learn how your business works, agree with you what the first version should do, and send a written scope with one fixed price in birr and the running costs listed separately. You see working progress during the build, and the code and data are yours at the end.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "erp-software-ethiopia",
+    title: "ERP Software in Ethiopia: What It Is and Whether You Need One",
+    description: "A plain explanation of ERP software for Ethiopian businesses: what it does, when a business is ready for one, why ERP projects fail, and how to start small.",
+    date: "2026-12-21",
+    service: "business-management-systems",
+    next: ["Business management systems in Ethiopia", "/services/business-management-systems"],
+    intro:
+      "ERP is one of those terms that everyone uses and few explain. It stands for enterprise resource planning, which does not help much. In plain words, an ERP is one system that holds the main records of a business, sales, stock, purchasing, finance and staff, so that every department works from the same numbers. This guide explains when that is worth having and how to avoid the common ways these projects go wrong.",
+    sections: [
+      {
+        h: "What an ERP actually does",
+        p: [
+          "In a business without one, sales keeps its own records, the store keeps another, and finance keeps a third. At the end of the month someone tries to make the three agree. In a business with an ERP, a sale is entered once: the stock goes down, the invoice is created and the income appears in the accounts, without anyone typing it again.",
+        ],
+        list: [
+          "Sales and customers: quotations, orders, invoices and what each customer owes.",
+          "Stock: what you have, where it is, and when to reorder.",
+          "Purchasing: orders to suppliers and what you owe them.",
+          "Finance: income, expenses and the reports the owner and the accountant need.",
+          "Staff: employees, attendance and payroll.",
+        ],
+      },
+      {
+        h: "Signs that your business is ready",
+        list: [
+          "The same information is typed into two or three different places.",
+          "Reports arrive weeks late, and people argue about which number is right.",
+          "You cannot say what is in stock without sending someone to count.",
+          "You have more than one branch and cannot see them together.",
+          "The business depends on one person who knows where everything is written.",
+        ],
+      },
+      {
+        h: "When you do not need one yet",
+        p: [
+          "A small business with one location and a handful of staff rarely needs a full ERP. A good point of sale and stock system, or a simple system for the one process that hurts most, will do more good at a fraction of the cost. Buy for the business you have today and can run tomorrow, not for the one in the brochure.",
+        ],
+      },
+      {
+        h: "Three ways to get one",
+        list: [
+          "An international product. Powerful and proven, but priced in foreign currency, built around how businesses work elsewhere, and usually needing a consultant to set up.",
+          "An open-source system adapted for you. No licence fee, but you still pay someone to install, adapt and support it, and it can be more than you need.",
+          "A system built around your business. It fits the way you already work and includes only what you use. It depends on choosing a developer who will still be there in five years.",
+        ],
+      },
+      {
+        h: "Why ERP projects fail",
+        list: [
+          "Trying to start everything on the same day. Begin with one department, get it working, then add the next.",
+          "Nobody inside the business owns the project. Someone senior has to make decisions and push the change through.",
+          "Staff are not trained, so they keep their notebooks and enter data late or not at all.",
+          "Old records are moved in without being cleaned, and the new system starts with wrong numbers.",
+          "The system is bent to copy every old habit instead of using the change to simplify the work.",
+        ],
+      },
+      {
+        h: "What to check for Ethiopia",
+        list: [
+          "Amharic where your staff need it, and the Ethiopian calendar and fiscal year in dates and reports.",
+          "Birr as the main currency, with foreign currency handled properly if you import.",
+          "Tax requirements. Ask exactly how the system works alongside the receipts and reports the tax authority requires, and confirm with your accountant.",
+          "What happens when the internet or the power is off.",
+          "Local support in your working hours, from people you can call.",
+        ],
+      },
+      {
+        h: "A sensible way to start",
+        p: [
+          "Pick the part of the business where mistakes cost the most, usually stock or sales. Put that into a system, train the people who use it, and run it for a few months. Then add purchasing, then finance. Each step pays for itself before you commit to the next.",
+          "ShebaByte builds business management systems this way: the parts you need, in the order that helps most, for a fixed price agreed before we start.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "ecommerce-website-ethiopia",
+    title: "How to Start Selling Online in Ethiopia: E-commerce Websites Explained",
+    description: "What an online shop in Ethiopia needs: products, ordering, payment, delivery and trust. A practical guide for businesses that want to sell through a website.",
+    date: "2026-12-21",
+    service: "website-development",
+    next: ["Website design and development in Ethiopia", "/services/website-development"],
+    intro:
+      "Plenty of Ethiopian businesses already sell online without calling it that: they post a photo on Telegram or Facebook, a customer sends a message, and a driver delivers. It works, until the messages become too many to answer. An e-commerce website takes over the repetitive part, showing the products, taking the order and recording the payment, so that you can serve more customers with the same staff.",
+    sections: [
+      {
+        h: "Social media shop or your own website?",
+        p: [
+          "You do not have to choose. Social media is where people discover you, and it costs nothing to start. But every order there is a conversation: the price, the size, the colour, the location, the payment. A website answers those questions before the customer asks, takes orders at midnight, and appears on Google when someone searches for what you sell.",
+          "Most businesses that do well online use both. The posts bring people in, and the link sends them to the website to order.",
+        ],
+      },
+      {
+        h: "What an online shop needs",
+        list: [
+          "Products with clear photos, prices in birr and honest descriptions.",
+          "Categories and a search box, so a customer finds an item in a few taps.",
+          "A basket and a short checkout. Every extra step loses customers.",
+          "Stock that updates, so you do not sell what you no longer have.",
+          "An admin page where your staff see new orders, mark them as paid and sent, and change products and prices themselves.",
+          "Order messages to the customer by SMS or email, so they know it worked.",
+          "Pages that load quickly on a phone and on mobile data, because that is how nearly all your customers will visit.",
+        ],
+      },
+      {
+        h: "Taking payment",
+        p: [
+          "You can begin with payment on delivery or by transfer, confirmed by your staff. When orders grow, a licensed payment gateway lets customers pay by mobile money or bank inside the website, and the order is marked as paid automatically.",
+          "We describe the options and what each needs from you in our guide on accepting online payments in Ethiopia.",
+        ],
+      },
+      {
+        h: "Delivery",
+        list: [
+          "Decide where you deliver. Starting with one city, or a few areas of it, is better than promising the whole country and failing.",
+          "Show the delivery fee before the customer pays, not after.",
+          "Addresses are often described rather than numbered. Collect a phone number and a landmark, and call before the driver leaves.",
+          "Choose between your own driver and a delivery company according to how many orders you have each day.",
+          "Give an honest delivery time and keep to it. One late delivery costs more than one lost sale.",
+        ],
+      },
+      {
+        h: "Earning the trust of a first-time buyer",
+        list: [
+          "Show a real phone number, a physical address if you have one, and who is behind the business.",
+          "Publish your return and refund policy in simple words.",
+          "Use your own photos of the real products.",
+          "Offer payment on delivery at the beginning. It removes the buyer's biggest fear.",
+          "Answer calls and messages quickly. Online buyers still want to know that a person is there.",
+        ],
+      },
+      {
+        h: "Before you launch",
+        list: [
+          "Make sure your trade licence covers what you plan to sell and how you plan to sell it. Ask the licensing office or your accountant if you are unsure.",
+          "Place ten test orders yourself, on a phone, from start to finish.",
+          "Agree who in your team checks for orders, and how often.",
+          "Start with your best-selling products, not the whole catalogue.",
+        ],
+      },
+      {
+        h: "Start small and grow",
+        p: [
+          "The first version of an online shop does not need every feature. A clear catalogue, a simple order form and payment on delivery are enough to learn what your customers actually buy. Add online payment, accounts and promotions once the orders justify them.",
+          "ShebaByte builds online shops and ordering systems for businesses in Ethiopia, for a fixed price agreed before we start.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hotel-management-system-ethiopia",
+    title: "Hotel Management Systems in Ethiopia: What to Look For",
+    description: "What a hotel, guest house or lodge in Ethiopia should expect from a management system: reservations, front desk, housekeeping, billing and online bookings.",
+    date: "2026-12-21",
+    service: "business-management-systems",
+    next: ["Business management systems in Ethiopia", "/services/business-management-systems"],
+    intro:
+      "A hotel sells something that cannot be stored: a room that is empty tonight is income lost for good. Running reservations from a paper book or a spreadsheet leads to the two mistakes hotels fear most, the room booked twice and the room left empty because nobody knew it was free. A hotel management system exists to prevent both. This guide explains what to expect from one and how to choose.",
+    sections: [
+      {
+        h: "What a hotel system does",
+        list: [
+          "Reservations. A calendar of every room, showing what is booked, by whom and until when.",
+          "Front desk. Check-in and check-out in a minute, with the guest's details recorded once.",
+          "Housekeeping. Which rooms are clean, which are being cleaned and which need repair.",
+          "Guest bills. Room, restaurant, laundry and other charges collected on one bill.",
+          "Payments. Cash, mobile money, card and transfer recorded separately, with deposits and balances clear.",
+          "Reports. Occupancy, income by day and by room type, and what is still owed.",
+        ],
+      },
+      {
+        h: "Bookings from your own website",
+        p: [
+          "Many guests, especially visitors from abroad and from other cities, look for a hotel online before they travel. If your own website shows real availability and takes a booking, the guest books with you directly. Without it, they call and wait for an answer, or book through a travel site that keeps a commission, or choose another hotel.",
+          "Ask whether the system can show availability on your website, and whether a booking made there appears on the front desk calendar at once.",
+        ],
+      },
+      {
+        h: "Travel sites and double bookings",
+        p: [
+          "If you also sell rooms through international booking sites, the same room is on sale in several places. Unless they are kept in step, two guests will arrive for one room. Some systems update these sites automatically through a tool called a channel manager. If you rely on travel sites, ask clearly whether this is included, which sites it covers and what it costs.",
+        ],
+      },
+      {
+        h: "Restaurant, bar and other services",
+        p: [
+          "In many hotels the restaurant and bar earn as much as the rooms. A guest should be able to sign a meal to the room and find it on the bill at check-out. Check whether the hotel system includes a point of sale for the restaurant, or connects to the one you have.",
+        ],
+      },
+      {
+        h: "What to check for Ethiopia",
+        list: [
+          "Guest registration. Hotels are expected to keep records of guests and their identification. The system should make this quick and easy to produce when asked.",
+          "Prices in birr and in foreign currency, if you quote both.",
+          "Receipts and tax. Ask exactly how the system works alongside the receipts the tax authority requires, and confirm with your accountant.",
+          "Power and internet. Ask what the front desk can still do when either is off.",
+          "Local support, including evenings and weekends, because that is when hotels are busiest.",
+        ],
+      },
+      {
+        h: "How to choose",
+        list: [
+          "Try it with your own rooms and prices, not a sample hotel.",
+          "Let the receptionists use it during a busy check-in. If it is slow, they will go back to the book.",
+          "Check who can change a price or delete a booking, and that every change is recorded with a name.",
+          "Make sure your guest and booking data is backed up and that you can take it with you.",
+          "Ask about the cost for each year, not only the first.",
+        ],
+      },
+      {
+        h: "Ready-made or built for you",
+        p: [
+          "A standard hotel with rooms and a restaurant is often well served by a ready-made system. A lodge with tours and transfers, a guest house with long-stay tenants, or a group with several properties may fit a system built around the way it works.",
+          "ShebaByte builds booking and management systems for hotels and guest houses in Ethiopia, along with the website that brings in direct bookings.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "clinic-management-software-ethiopia",
+    title: "Clinic Management Software in Ethiopia: What to Look For",
+    description: "What a clinic in Ethiopia should expect from management software: patient records, appointments, billing, laboratory and pharmacy, and keeping patient data safe.",
+    date: "2026-12-21",
+    service: "business-management-systems",
+    next: ["Business management systems in Ethiopia", "/services/business-management-systems"],
+    intro:
+      "In a busy clinic the paper card is the weak point. It is searched for while the patient waits, it is sometimes not found, and the history inside it is only as good as the handwriting. Clinic management software replaces the card room with records that open in seconds, and connects the reception, the doctor, the laboratory and the cashier so the patient is not sent back and forth with slips of paper.",
+    sections: [
+      {
+        h: "What clinic software does",
+        list: [
+          "Patient registration. Each patient is registered once and found again by name, phone number or card number.",
+          "Appointments and the queue. Who is booked, who has arrived and who is next for each doctor.",
+          "Visit records. Complaints, findings, diagnosis and treatment, written by the doctor and kept with the patient's history.",
+          "Laboratory and imaging. Requests go to the laboratory on screen, and results come back into the patient's record.",
+          "Prescriptions and pharmacy. The prescription reaches the pharmacy without being rewritten, and the stock goes down when it is dispensed.",
+          "Billing. Consultation, tests and medicines collected on one bill, with cash, mobile money and credit customers recorded separately.",
+          "Reports. Patients seen, income by service, and the figures you need for your own planning and for reporting.",
+        ],
+      },
+      {
+        h: "Patient data must be protected",
+        p: [
+          "Medical records are the most private information a business can hold. Whatever system you choose, the protection of that information matters more than any feature.",
+        ],
+        list: [
+          "Every member of staff has their own account. Shared passwords make it impossible to know who saw or changed a record.",
+          "People see only what their job needs. A cashier needs the bill, not the diagnosis.",
+          "The system records who opened and who changed each record.",
+          "Backups are made automatically and kept somewhere safe, and someone has tested that they can be restored.",
+          "You know where the data is stored and who else can reach it. Ask your supplier directly.",
+        ],
+      },
+      {
+        h: "Fitting the way a clinic really works",
+        list: [
+          "Speed at the reception desk. Registering a returning patient should take seconds.",
+          "Little typing for doctors. Lists to choose from and templates for common visits, or the doctors will not use it.",
+          "Organisations that pay for their staff. Credit customers and insurers need their own price lists and monthly statements.",
+          "Ethiopian calendar dates where your staff and patients expect them.",
+          "Printing. Prescriptions, laboratory results, receipts and medical certificates in your clinic's own format.",
+        ],
+      },
+      {
+        h: "Power, internet and hardware",
+        list: [
+          "A system in the browser runs on the computers, tablets and phones you already have.",
+          "Ask what still works when the internet is down. A clinic cannot stop seeing patients.",
+          "Laptops and tablets carry on through a power cut. Desktop computers need a backup supply.",
+          "If the system is installed on a computer in the clinic, ask who looks after that computer and its backups.",
+        ],
+      },
+      {
+        h: "Moving from paper cards",
+        p: [
+          "You do not have to type in every old card. Most clinics start by registering each patient in the system as they next visit, and keep the paper card room for reference until it is no longer needed. Begin with registration and billing, add the doctors' records once the reception is comfortable, then the laboratory and pharmacy.",
+        ],
+      },
+      {
+        h: "How to choose",
+        list: [
+          "Ask to see it used with realistic patients, from registration to payment.",
+          "Let a doctor, a receptionist and a laboratory technician each try their own part.",
+          "Check the rules that apply to medical records and reporting for a facility of your type, and confirm that the system helps you meet them.",
+          "Ask who trains new staff a year from now.",
+          "Make sure the patient data is yours, and that you can take it with you if you change supplier.",
+        ],
+      },
+      {
+        h: "Ready-made or built for you",
+        p: [
+          "A general clinic can often use a ready-made system. A speciality clinic, a diagnostic centre or a group with several branches usually has its own way of working, and may be better served by software built around it.",
+          "ShebaByte builds management systems for clinics, pharmacies and other businesses in Ethiopia, for a fixed price agreed before we start.",
+        ],
+      },
+    ],
+  },
   /* ---------- Amharic guides ---------- */
   {
     slug: "am-website-cost-ethiopia",
@@ -905,6 +1280,129 @@ export const guides: Guide[] = [
           "ትልቅ ድረ-ገጽ አያስፈልግዎትም። ስለ ድርጅትዎ፣ ስለ አገልግሎቶችዎ እና ስለ አድራሻዎ የሚናገሩ ጥቂት ገጾች ለመጀመር በቂ ናቸው። ንግድዎ ሲያድግ ድረ-ገጹም አብሮ ያድጋል።",
           "ShebaByte በኢትዮጵያ ላሉ ድርጅቶች ድረ-ገጽ ይሠራል። የመጀመሪያው ውይይት ነፃ ነው።",
         ],
+      },
+    ],
+  },
+  {
+    slug: "am-choose-software-company-ethiopia",
+    lang: "am",
+    twin: "choose-software-company-ethiopia",
+    ogTitle: "How to Choose a Software Company in Ethiopia (Amharic)",
+    title: "በኢትዮጵያ የሶፍትዌር ድርጅት እንዴት መምረጥ ይቻላል?",
+    description: "የሶፍትዌር ድርጅት ከመቅጠርዎ በፊት ማረጋገጥ ያለብዎት ነገሮች፦ የቀድሞ ሥራ፣ ባለቤትነት፣ ዋጋ፣ ድጋፍ እና የማስጠንቀቂያ ምልክቶች።",
+    date: "2026-12-21",
+    next: ["ለድርጅትዎ የሚሠራ ሶፍትዌር (በእንግሊዝኛ)", "/services/custom-software-development"],
+    intro:
+      "የቴክኖሎጂ ባለሙያ ካልሆኑ የሶፍትዌር ድርጅት መምረጥ ከባድ ነው። ሁሉም ድርጅት “ባለሙያ ነን” ይላል፤ ኮዱን አንብበው ማረጋገጥ ደግሞ አይችሉም። ግን ኮዱን ማንበብ አያስፈልግዎትም። ሥራውን በትክክል የሚያስረክቡ ድርጅቶች ኮድ ከመጻፋቸው በፊትም አሠራራቸው የተለየ ነው። ምን ማየት እንዳለብዎት እዚህ እናብራራለን።",
+    sections: [
+      {
+        h: "መጀመሪያ የራስዎን ችግር በግልጽ ይወቁ",
+        p: ["ለማንም ከመደወልዎ በፊት በቀላል ቃላት ግማሽ ገጽ ይጻፉ፦ ዛሬ በንግድዎ ውስጥ ምን ችግር አለ? አዲሱን ሲስተም ማን ይጠቀማል? ቢሠራ ምን ይለወጣል? መፍትሔውን ማወቅ አያስፈልግዎትም፤ ጥሩ ድርጅት ከእርስዎ ጋር ሆኖ ያገኘዋል። ችግሩ ግልጽ ከሆነ ግን የተለያዩ ድርጅቶች የሚያቀርቡትን ማወዳደር ይችላሉ።"],
+      },
+      {
+        h: "ማረጋገጥ ያለብዎት ነገሮች",
+        list: [
+          "ሊከፍቱት የሚችሉት ሥራ። ፎቶ ሳይሆን በራስዎ ስልክ ላይ ሊጠቀሙበት የሚችሉትን የሠሩትን ሥራ ይጠይቁ። በሞባይል ዳታ ምን ያህል በፍጥነት እንደሚከፈት ይመልከቱ።",
+          "ስለ ንግድዎ ይጠይቃሉ? በመጀመሪያዎቹ አምስት ደቂቃዎች ዋጋ የሚናገር ድርጅት ሥራውን አልተረዳም። ጥሩዎቹ መጀመሪያ ብዙ ጥያቄ ይጠይቃሉ።",
+          "በጽሑፍ የተዘረዘረ ሥራ። ምን እንደሚሠራ በሚገባዎት ቋንቋ የሚዘረዝር ሰነድ ሊደርስዎት ይገባል።",
+          "ቋሚ ዋጋ ወይም ግልጽ የአከፋፈል መንገድ። ጠቅላላ ዋጋው እንዴት ሊለወጥ እንደሚችል እና ማን እንደሚወስን ይወቁ።",
+          "ባለቤትነት። ሥራው ሲያልቅ ኮዱ፣ ዲዛይኑ፣ ዳታው፣ ዶሜይን ስሙ እና ሁሉም አካውንቶች የእርስዎ መሆን አለባቸው። ይህንን በጽሑፍ ያስፍሩ።",
+          "የሚታይ ሂደት። በመጨረሻ ብቻ ሳይሆን በየአንድ ወይም ሁለት ሳምንቱ የሚሠራ ሶፍትዌር ሊያሳዩዎት ይገባል።",
+          "ከሥራው በኋላ ያለ ድጋፍ። ለማን እንደሚደውሉ፣ በምን ያህል ፍጥነት እንደሚመልሱ እና ምን ያህል እንደሚያስከፍል ይጠይቁ።",
+          "አነጋገራቸው። አሁን ያለ ቴክኒካል ቃላት ማስረዳት ካልቻሉ በኋላ አይሻሻልም።",
+        ],
+      },
+      {
+        h: "የማስጠንቀቂያ ምልክቶች",
+        list: [
+          "ከሌሎቹ ሁሉ በጣም ያነሰ ዋጋ። አንድ ነገር ተትቷል፣ ወይም ሥራው መሃል ላይ ይቆማል።",
+          "ምንም ነገር ሳይሠራ ሙሉ ክፍያ መጠየቅ።",
+          "የጽሑፍ ስምምነት አለመኖር፣ ወይም ስምምነቱ የሥራው ባለቤት ማን እንደሆነ አለመግለጹ።",
+          "“ሁሉም ቀላል ነው፤ በጥቂት ቀናት ያልቃል” የሚል ቃል።",
+          "አካውንቶች፣ ሆስቲንግ እና ዶሜይን ስም በሠሪው ስም መመዝገባቸው።",
+          "ከመክፈልዎ በፊት የዘገየ ወይም ግልጽ ያልሆነ መልስ። ከከፈሉ በኋላ የበለጠ ይዘገያል።",
+        ],
+      },
+      {
+        h: "የግል ባለሙያ ወይስ ድርጅት?",
+        p: ["ለትንሽ ድረ-ገጽ ጥሩ የግል ባለሙያ ትክክለኛ ምርጫ ሊሆን ይችላል። አደጋው አንድ ሰው ሥራ ሊበዛበት፣ ሊታመም ወይም ላይገኝ መቻሉ ነው፤ ያኔ ፕሮጀክትዎ አብሮ ይቆማል። ንግድዎ በየቀኑ ለሚጠቀምበት ሲስተም ከአንድ በላይ ሰው አሠራሩን እንደሚያውቅ፣ ኮዱ እና የይለፍ ቃሎቹም በእጅዎ እንዳሉ ያረጋግጡ።"],
+      },
+      {
+        h: "ከኢትዮጵያ ውጭ ያለ ድርጅት ልፈልግ?",
+        p: ["የውጭ ድርጅቶች በጣም ጥሩ ሊሆኑ ይችላሉ። ተግባራዊውን ጎን ግን ያስቡ፦ ክፍያው በውጭ ምንዛሪ ነው፣ የሥራ ሰዓታቸው የተለየ ነው፣ እዚህ ንግድ እንዴት እንደሚሠራም አይተው አያውቁም። የአገር ውስጥ ድርጅት ብርን፣ የሞባይል ገንዘብን፣ አማርኛን፣ የኢትዮጵያን ቀን አቆጣጠር እና ከቢሮ ውጭ ኔትወርኩ ምን እንደሚመስል ያውቃል። ለአብዛኞቹ የንግድ ሲስተሞች ይህ ዕውቀት ከምንም በላይ አስፈላጊ ነው።"],
+      },
+      {
+        h: "በትንሹ ይጀምሩ",
+        p: [
+          "ስለ አንድ ድርጅት እርግጠኛ ካልሆኑ በትልቁ ፕሮጀክትዎ አይጀምሩ። ቋሚ ዋጋ ያለው ትንሽ የመጀመሪያ ሥራ ይስማሙ፦ ድረ-ገጽ ወይም የሲስተሙ አንድ ክፍል። እንዴት እንደሚሠሩ በትንሽ አደጋ ያውቃሉ።",
+          "በ ShebaByte የመጀመሪያው ውይይት ነፃ ነው፤ የሚሠራው ሥራ እና ዋጋው ሥራ ከመጀመሩ በፊት በጽሑፍ ይሰፍራል፤ የምንሠራው ሁሉ የእርስዎ ነው።",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "am-mobile-app-cost-ethiopia",
+    lang: "am",
+    twin: "mobile-app-cost-ethiopia",
+    ogTitle: "How Much Does a Mobile App Cost in Ethiopia? (Amharic)",
+    title: "በኢትዮጵያ የሞባይል መተግበሪያ ማሠራት ምን ያህል ያስከፍላል?",
+    description: "በኢትዮጵያ የሞባይል መተግበሪያ ዋጋን የሚወስኑ ነገሮች፣ ከተለቀቀ በኋላ የሚቀጥሉ ወጪዎች እና የመጀመሪያውን ስሪት በአቅምዎ ልክ የሚያደርጉበት መንገድ።",
+    date: "2026-12-21",
+    next: ["የሞባይል መተግበሪያ ልማት (በእንግሊዝኛ)", "/services/mobile-app-development"],
+    intro:
+      "የሞባይል መተግበሪያ ከድረ-ገጽ የበለጠ ያስከፍላል፤ በርካሽ እና በውድ ዋጋ መካከል ያለው ልዩነትም ሰፊ ነው። ምክንያቱም “መተግበሪያ” የስልክ መደወያ ቁልፍ ያለው ቀላል የዕቃ ዝርዝር ሊሆን ይችላል፤ አሽከርካሪዎች፣ ክፍያ እና የቀጥታ ክትትል ያለው ሙሉ የማድረሻ አገልግሎትም ሊሆን ይችላል። ይህ መመሪያ የሚከፍሉት ለምን እንደሆነ እና ወጪውን እንዴት መቀነስ እንደሚችሉ ያብራራል።",
+    sections: [
+      {
+        h: "ዋጋውን የሚወስኑ ነገሮች",
+        list: [
+          "የገጾች ብዛት እና እያንዳንዱ የሚሠራው ሥራ። መረጃ ብቻ የሚያሳይ ገጽ በፍጥነት ይሠራል። ሰዎች የሚያዝዙበት፣ የሚከፍሉበት ወይም የሚጻጻፉበት ገጽ ግን ጊዜ ይወስዳል።",
+          "አንድሮይድ ብቻ ወይስ አንድሮይድ እና አይፎን። በኢትዮጵያ አብዛኛው ስልክ አንድሮይድ ነው። አይፎንን መጨመር ተጨማሪ ሥራ እና ፍተሻ ይጠይቃል።",
+          "አካውንት እና መግቢያ። ሰዎች አካውንት ከፍተው የሚገቡ ከሆነ ምዝገባ፣ የተረሳ የይለፍ ቃል ማስተካከያ እና መረጃቸውን በደህና የሚያስቀምጥ ቦታ ያስፈልጋል።",
+          "ከመተግበሪያው ጀርባ ያለው ሲስተም። መተግበሪያው ሰዎች የሚያዩት ክፍል ብቻ ነው። ትዕዛዞች፣ ተጠቃሚዎች እና ሪፖርቶች የሚቀመጡበት ሰርቨር እና የአስተዳደር ገጽም መሠራት አለባቸው።",
+          "ክፍያ። ከሞባይል ገንዘብ ወይም ከክፍያ አገልግሎት ሰጪ ጋር ማገናኘት የልማት ሥራ፣ ፍተሻ እና ከአቅራቢው ጋር ስምምነት ይጠይቃል።",
+          "በደካማ ኔትወርክ መሥራት። ኔትወርክ ሲቋረጥም የሚሠራ መተግበሪያ እዚህ የበለጠ ጠቃሚ ነው፤ ለመሥራት ግን የበለጠ ሥራ ይጠይቃል።",
+          "ቋንቋ። አማርኛ እና እንግሊዝኛ ከሆነ እያንዳንዱ ገጽ ለሁለቱም ይጻፋል፣ ይፈተሻል።",
+        ],
+      },
+      {
+        h: "ከተለቀቀ በኋላ የሚቀጥሉ ወጪዎች",
+        p: ["መተግበሪያውን ማሠራት ትልቁ ወጪ ነው፤ የመጨረሻው ግን አይደለም። ዋጋ ከመስማማትዎ በፊት ስለ እነዚህ ይጠይቁ፦"],
+        list: [
+          "የአፕ ስቶር አካውንቶች። ጉግል እና አፕል መተግበሪያ ለማውጣት በውጭ ምንዛሪ ክፍያ ይጠይቃሉ። አካውንቱ በሠሪው ሳይሆን በድርጅትዎ ስም መሆን አለበት።",
+          "ሆስቲንግ። ተጠቃሚዎችዎን እና ትዕዛዞችዎን የሚያስቀምጠው ሰርቨር መተግበሪያው እስከሠራ ድረስ በየወሩ ይከፈልበታል።",
+          "ማሻሻያዎች። ስልኮች እና የአፕ ስቶር ሕጎች በየዓመቱ ይለወጣሉ። ፈጽሞ የማይሻሻል መተግበሪያ ከጊዜ በኋላ መሥራት ያቆማል።",
+          "መልእክቶች። መተግበሪያው በኤስኤምኤስ ኮድ የሚልክ ከሆነ እያንዳንዱ መልእክት ትንሽ ክፍያ አለው።",
+          "ድጋፍ እና አዳዲስ አገልግሎቶች። ተጠቃሚዎች በጥቂት ሳምንታት ውስጥ ለውጥ ይጠይቃሉ፤ ለዚህ በጀት ይያዙ።",
+        ],
+      },
+      {
+        h: "መተግበሪያ በእርግጥ ያስፈልግዎታል?",
+        p: ["ብዙ ጊዜ ትክክለኛው መልስ “ገና ነው” የሚል ነው። ሰዎች አልፎ አልፎ ብቻ የሚጠቀሙበት ከሆነ ፈጣን ድረ-ገጽ ተመሳሳይ ሥራ በአነስተኛ ዋጋ ይሠራል፤ በሁሉም ስልክ ይከፈታል፤ ማውረድም አያስፈልገውም። መተግበሪያ ወጪውን የሚመልሰው ተመሳሳይ ሰዎች በሳምንት ብዙ ጊዜ ሲጠቀሙበት፣ ወይም ማሳወቂያ፣ ካሜራ ወይም መገኛ ቦታ ሲያስፈልግ ነው።"],
+      },
+      {
+        h: "የመጀመሪያውን ስሪት በአቅምዎ ልክ ለማድረግ",
+        list: [
+          "መተግበሪያው በደንብ ሊሠራው የሚገባውን አንድ ነገር ይጻፉ፤ መጀመሪያ እሱን ብቻ ያሠሩ።",
+          "አብዛኞቹ ደንበኞችዎ አንድሮይድ የሚጠቀሙ ከሆነ በአንድሮይድ ይጀምሩ፤ ሐሳቡ ሲሳካ አይፎንን ይጨምሩ።",
+          "ዕቃ ሲደርስ በሚከፈል ክፍያ ወይም በባንክ ዝውውር ይጀምሩ፤ በመተግበሪያ ውስጥ መክፈልን በሁለተኛው ስሪት ይጨምሩ።",
+          "ለሠራተኞችዎ ሁለተኛ መተግበሪያ ከማሠራት ይልቅ በብራውዘር የሚከፈት የአስተዳደር ገጽ ይጠቀሙ።",
+          "ለሌላ ነገር ገንዘብ ከማውጣትዎ በፊት የመጀመሪያውን ስሪት ለሃያ እውነተኛ ደንበኞች ይስጡ።",
+        ],
+      },
+      {
+        h: "ሠሪውን የሚጠይቋቸው ጥያቄዎች",
+        list: [
+          "ዋጋው ቋሚ ነው? የትኞቹን ገጾች እና አገልግሎቶች ያካትታል?",
+          "ዋጋው ሰርቨሩን እና የአስተዳደር ገጹን ያካትታል?",
+          "ኮዱ የማን ነው? የአፕ ስቶር አካውንቶቹስ በማን ስም ናቸው?",
+          "ከተለቀቀ በኋላ በየወሩ እና በየዓመቱ ምን እከፍላለሁ?",
+          "በሥራው ወቅት የሚሠሩ ስሪቶችን በራሴ ስልክ ላይ መሞከር እችላለሁ?",
+          "የስልክ ማሻሻያ አንድ ነገር ሲያበላሽ ማን ያስተካክለዋል?",
+        ],
+      },
+      {
+        h: "ShebaByte የመተግበሪያ ዋጋ የሚያወጣው እንዴት ነው",
+        p: ["በነፃ ውይይት እንጀምራለን፤ የመጀመሪያው ስሪት በእርግጥ ምን እንደሚያስፈልገው አብረን እንወስናለን። ከዚያ የሚሠራውን ሥራ በጽሑፍ እና አንድ ቋሚ ዋጋ በብር እንልክልዎታለን፤ ቀጣይ ወጪዎችንም ለይተን እናሳያለን። በሥራው ወቅት የሚሠሩ ስሪቶችን በራስዎ ስልክ ይሞክራሉ፤ በመጨረሻም ኮዱ እና አካውንቶቹ የእርስዎ ናቸው።"],
       },
     ],
   },
