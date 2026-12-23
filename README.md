@@ -18,12 +18,12 @@ npm run build && npm start         # production build
 ## Configuration (`.env.local` / hosting environment variables)
 | Variable | Purpose |
 |---|---|
-| `GMAIL_USER` | Gmail address that sends contact-form emails |
-| `GMAIL_APP_PASSWORD` | 16-character Google **App Password** (Google Account → Security → 2-Step Verification → App passwords). Never commit it. |
+| `MAIL_USER` | Business mailbox (Neo) that sends contact-form emails, e.g. info@shebabyte.com |
+| `MAIL_PASSWORD` | Password of that mailbox. If you change the mailbox password, update it here and in Vercel. Never commit it. |
 | `CONTACT_TO` | Where messages are delivered (defaults to info@shebabyte.com) |
 | `NEXT_PUBLIC_SITE_URL` | Public site URL for SEO/sitemap, e.g. `https://shebabyte.com` (on Vercel it falls back to the production domain automatically) |
 
-Without Gmail credentials the form works in development (messages are logged) but shows an error in production so messages are never silently lost.
+Without mail credentials the form works in development (messages are logged) but shows an error in production so messages are never silently lost.
 
 ## Content
 All copy lives in `lib/data.ts` (services, process, FAQ, contact details). Set `contact.linkedin` to show LinkedIn links.
@@ -43,7 +43,7 @@ Set `GOOGLE_SITE_VERIFICATION` / `BING_SITE_VERIFICATION` to the codes from Goog
 1. Open `/admin/reviews` and sign in with `ADMIN_PASSWORD`.
 2. Check it is from a real client, then **Publish**, hide or delete it. Nothing appears on the site until you publish it.
 
-The site also tries to email you when a review arrives (this needs the Gmail variables).
+The site also tries to email you when a review arrives (this needs the mail variables).
 
 A message you can send a client on WhatsApp:
 
