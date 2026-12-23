@@ -2,7 +2,7 @@
 
 Company website for **ShebaByte** — a technology company building software and digital solutions for businesses.
 
-📍 Saris, Adey Ababa, Addis Ababa, Ethiopia · 📞 +251 940 263 748 · ✉️ shebabyte@gmail.com
+📍 Saris, Adey Ababa, Addis Ababa, Ethiopia · 📞 +251 940 263 748 · ✉️ info@shebabyte.com
 
 **Stack:** Next.js (App Router) · React 19 · TypeScript · Tailwind CSS v4
 
@@ -20,7 +20,7 @@ npm run build && npm start         # production build
 |---|---|
 | `GMAIL_USER` | Gmail address that sends contact-form emails |
 | `GMAIL_APP_PASSWORD` | 16-character Google **App Password** (Google Account → Security → 2-Step Verification → App passwords). Never commit it. |
-| `CONTACT_TO` | Where messages are delivered (defaults to shebabyte@gmail.com) |
+| `CONTACT_TO` | Where messages are delivered (defaults to info@shebabyte.com) |
 | `NEXT_PUBLIC_SITE_URL` | Public site URL for SEO/sitemap, e.g. `https://shebabyte.com` (on Vercel it falls back to the production domain automatically) |
 
 Without Gmail credentials the form works in development (messages are logged) but shows an error in production so messages are never silently lost.

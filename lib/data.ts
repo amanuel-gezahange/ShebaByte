@@ -179,7 +179,7 @@ export const faqs = [
 export const contact = {
   address: "Saris, Adey Ababa, Addis Ababa — Ethiopia",
   phones: ["+251 940 263 748"],
-  email: "shebabyte@gmail.com",
+  email: "info@shebabyte.com",
   whatsapp: "https://wa.me/251940263748",
   // TODO: add the ShebaByte LinkedIn company page, e.g. "https://www.linkedin.com/company/shebabyte".
   // Must be a public page/profile URL (not linkedin.com/feed). Links stay hidden while empty.

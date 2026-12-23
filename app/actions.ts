@@ -24,7 +24,7 @@ async function deliver(mail: { subject: string; text: string; replyTo?: string }
   if (!user || !pass) return "off";
   try {
     const transporter = nodemailer.createTransport({ service: "gmail", auth: { user, pass } });
-    await transporter.sendMail({ from: `"ShebaByte website" <${user}>`, to: process.env.CONTACT_TO || "shebabyte@gmail.com", ...mail });
+    await transporter.sendMail({ from: `"ShebaByte website" <${user}>`, to: process.env.CONTACT_TO || "info@shebabyte.com", ...mail });
     return "sent";
   } catch (e) {
     console.error("[mail] send failed", e);
@@ -35,7 +35,7 @@ async function deliver(mail: { subject: string; text: string; replyTo?: string }
 export async function sendContact(_prev: ContactState, form: FormData): Promise<ContactState> {
   // Honeypot: real visitors never fill this hidden field. Pretend success for bots.
   if (String(form.get("website") ?? "").trim()) return { ok: true, message: "Thanks! We'll be in touch shortly." };
-  if (await tooMany("contact")) return { ok: false, message: "You've sent several messages recently. Please wait a few minutes, or email shebabyte@gmail.com directly." };
+  if (await tooMany("contact")) return { ok: false, message: "You've sent several messages recently. Please wait a few minutes, or email info@shebabyte.com directly." };
 
   const name = field(form, "name", 100);
   // Visitors may leave a phone number or an email address, whichever they prefer.
@@ -66,7 +66,7 @@ export async function sendContact(_prev: ContactState, form: FormData): Promise<
   }
   // Never pretend a message was delivered.
   if (result === "off") console.error("[contact] GMAIL_USER / GMAIL_APP_PASSWORD are not set — message NOT sent");
-  return { ok: false, message: "Sorry, we couldn't send your message. Please email shebabyte@gmail.com or call us instead.", values };
+  return { ok: false, message: "Sorry, we couldn't send your message. Please email info@shebabyte.com or call us instead.", values };
 }
 
 /** A star rating and review from the website. It waits in /admin/reviews until approved. */

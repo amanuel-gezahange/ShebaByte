@@ -1194,6 +1194,76 @@ export const guides: Guide[] = [
       },
     ],
   },
+  {
+    slug: "choose-web-design-company-ethiopia",
+    title: "How to Choose a Web Design Company in Ethiopia",
+    description: "How to compare web design companies in Ethiopia: what to test on their past websites, the questions to ask before you pay, and what you should own at the end.",
+    date: "2026-12-22",
+    service: "website-development",
+    next: ["Website design and development in Ethiopia", "/services/website-development"],
+    intro:
+      "Search for a web design company in Ethiopia and you will find dozens, all with a nice-looking homepage of their own. That tells you very little. What matters is the websites they have built for other businesses, and you can judge those yourself in ten minutes with nothing but your phone. This guide shows you what to test, what to ask, and what to get in writing.",
+    sections: [
+      {
+        h: "Test their past work on your own phone",
+        p: [
+          "Ask for three websites they built for real businesses, then open each one on your phone using mobile data, not office Wi-Fi. This is how most of your customers will see your site, so it is the fairest test there is.",
+        ],
+        list: [
+          "Speed. Count the seconds until you can read the page. If you are still waiting after five, customers will have left.",
+          "Fit. The text should be readable without zooming, and nothing should run off the side of the screen.",
+          "Contact. Try to call or message the business from the site. It should take one tap.",
+          "Still alive. Check that the sites are online and up to date. A portfolio full of dead links says something about support after launch.",
+          "Different from each other. If all three look the same with the logo changed, you are buying a template, which is fine only if the price reflects it.",
+        ],
+      },
+      {
+        h: "Search for their clients on Google",
+        p: [
+          "A website that nobody can find does little for a business. Type the name of one of their clients into Google, then type what that client sells and the city. If the client's own name does not bring up the site, the basics were skipped.",
+          "Nobody can honestly promise you first place on Google, and you should be careful of anyone who does. What a good company can promise is that the site is built so Google can read it properly: clear page titles, fast loading, and a page for each service you offer.",
+        ],
+      },
+      {
+        h: "Questions to ask before you agree a price",
+        list: [
+          "Is the design made for my business, or is it a template? Either can be right, but you should know which you are paying for.",
+          "Who writes the text and supplies the photos? This is the part that most often delays a website.",
+          "Will the site be in English, Amharic or both? Ask to see an Amharic page they have built, and check that the letters display correctly on your phone.",
+          "Can my own staff change text, prices and photos after launch, and will you train them?",
+          "What will I pay every year after the first, for the domain name, hosting and maintenance?",
+          "How long will it take, and what do you need from me to keep to that date?",
+          "Who do I call when something breaks, and how quickly do you answer?",
+        ],
+      },
+      {
+        h: "What you should own at the end",
+        p: [
+          "This is the point that causes the most trouble later, so settle it before you pay anything. When the work is finished, these should be in your company's name, with the passwords in your hands:",
+        ],
+        list: [
+          "The domain name. If it is registered under the designer's account, you cannot move your website without their permission.",
+          "The hosting account, or at least full access to it.",
+          "The website files and the design, so another developer could continue the work.",
+          "Your business email accounts and any Google listings set up for you.",
+        ],
+      },
+      {
+        h: "Comparing two quotes",
+        p: [
+          "Two prices for \"a website\" are rarely prices for the same thing. Before you compare the totals, put the quotes side by side and check that each one covers the same number of pages, the same languages, the same features, and the same yearly costs. A lower price that leaves out hosting, content or Amharic is not the cheaper offer.",
+          "Then look at how each company behaved while quoting. The one that asked about your customers and your business before naming a price has already started doing the job properly.",
+        ],
+      },
+      {
+        h: "A simple way to decide",
+        p: [
+          "Pick the company whose past websites passed the phone test, who answered your questions in plain words, and who put the scope, the price and the ownership in writing. Looks matter, but a fast, clear website that customers can find and use will bring you more business than a beautiful one that loads slowly.",
+          "At ShebaByte the first conversation is free, the price is fixed and written down before we start, and the domain, the accounts and the website all belong to you.",
+        ],
+      },
+    ],
+  },
   /* ---------- Amharic guides ---------- */
   {
     slug: "am-website-cost-ethiopia",
