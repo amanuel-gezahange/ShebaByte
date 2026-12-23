@@ -20,6 +20,7 @@ npm run build && npm start         # production build
 |---|---|
 | `MAIL_USER` | Business mailbox (Neo) that sends contact-form emails, e.g. info@shebabyte.com |
 | `MAIL_PASSWORD` | Password of that mailbox. If you change the mailbox password, update it here and in Vercel. Never commit it. |
+| `GMAIL_USER`, `GMAIL_APP_PASSWORD` | Optional backup sender: a Gmail address and its 16-character Google App Password. Used only when sending through the mailbox above fails. |
 | `CONTACT_TO` | Where messages are delivered (defaults to info@shebabyte.com) |
 | `NEXT_PUBLIC_SITE_URL` | Public site URL for SEO/sitemap, e.g. `https://shebabyte.com` (on Vercel it falls back to the production domain automatically) |
 

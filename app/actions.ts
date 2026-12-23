@@ -17,19 +17,24 @@ const isPhone = (s: string) => /^\+?[\d\s()-]+$/.test(s) && s.replace(/\D/g, "")
 const oneLine = (s: string) => s.replace(/[\r\n]+/g, " ").trim();
 const field = (form: FormData, k: string, max: number) => oneLine(String(form.get(k) ?? "")).slice(0, max);
 
-/** Emails the site owner through the business mailbox (Neo). "off" means no mail credentials are set, so nothing was sent. */
+/** Emails the site owner. Tries the business mailbox (Neo) first, then Gmail as a backup, using whichever have credentials set.
+    "off" means no mail credentials are set at all, so nothing was sent. */
 async function deliver(mail: { subject: string; text: string; replyTo?: string }): Promise<"sent" | "off" | "failed"> {
-  const user = process.env.MAIL_USER;
-  const pass = process.env.MAIL_PASSWORD;
-  if (!user || !pass) return "off";
-  try {
-    const transporter = nodemailer.createTransport({ host: process.env.MAIL_HOST || "smtp0001.neo.space", port: 465, secure: true, auth: { user, pass } });
-    await transporter.sendMail({ from: `"ShebaByte website" <${user}>`, to: process.env.CONTACT_TO || "info@shebabyte.com", ...mail });
-    return "sent";
-  } catch (e) {
-    console.error("[mail] send failed", e);
-    return "failed";
+  const env = process.env;
+  const senders = [
+    env.MAIL_USER && env.MAIL_PASSWORD && { name: "neo", user: env.MAIL_USER, transport: { host: env.MAIL_HOST || "smtp0001.neo.space", port: 465, secure: true, auth: { user: env.MAIL_USER, pass: env.MAIL_PASSWORD } } },
+    env.GMAIL_USER && env.GMAIL_APP_PASSWORD && { name: "gmail", user: env.GMAIL_USER, transport: { service: "gmail", auth: { user: env.GMAIL_USER, pass: env.GMAIL_APP_PASSWORD } } },
+  ].filter((s) => !!s);
+  if (!senders.length) return "off";
+  for (const s of senders) {
+    try {
+      await nodemailer.createTransport(s.transport).sendMail({ from: `"ShebaByte website" <${s.user}>`, to: env.CONTACT_TO || "info@shebabyte.com", ...mail });
+      return "sent";
+    } catch (e) {
+      console.error(`[mail] send through ${s.name} failed`, e);
+    }
   }
+  return "failed";
 }
 
 export async function sendContact(_prev: ContactState, form: FormData): Promise<ContactState> {
@@ -61,11 +66,11 @@ export async function sendContact(_prev: ContactState, form: FormData): Promise<
   if (result === "sent") return { ok: true, message: thanks };
   if (result === "off" && isDev) {
     // Local development without email credentials: log instead of sending.
-    console.log("[contact:not-sent — set MAIL_USER and MAIL_PASSWORD]", values);
+    console.log("[contact:not-sent — set MAIL_USER and MAIL_PASSWORD, or the GMAIL_ pair]", values);
     return { ok: true, message: `${thanks} (Dev mode: email not sent — add MAIL_USER and MAIL_PASSWORD to .env.local.)` };
   }
   // Never pretend a message was delivered.
-  if (result === "off") console.error("[contact] MAIL_USER / MAIL_PASSWORD are not set — message NOT sent");
+  if (result === "off") console.error("[contact] no mail credentials are set — message NOT sent");
   return { ok: false, message: "Sorry, we couldn't send your message. Please email info@shebabyte.com or call us instead.", values };
 }
 
