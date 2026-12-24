@@ -184,4 +184,7 @@ export const contact = {
   // TODO: add the ShebaByte LinkedIn company page, e.g. "https://www.linkedin.com/company/shebabyte".
   // Must be a public page/profile URL (not linkedin.com/feed). Links stay hidden while empty.
   linkedin: "",
+  // Other public ShebaByte profiles (Facebook, Instagram, X, Telegram channel, Clutch, Google Business Profile, GitHub...).
+  // Use the exact name "ShebaByte" on each. They appear in the footer and in the search-engine data (sameAs), which is how Google learns the brand.
+  profiles: ["https://www.google.com/maps/place/ShebaByte/@9.1491755,40.499395,6z/data=!3m1!4b1!4m6!3m5!1s0x8b820cb4f6a44f5b:0x5586b1d8f8875557!8m2!3d9.1491755!4d40.499395!16s%2Fg%2F11_20kcvqm"],
 };

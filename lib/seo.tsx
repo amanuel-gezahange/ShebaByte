@@ -15,6 +15,8 @@ const areaServed = [
   { "@type": "Country", name: "Ethiopia" },
 ];
 
+const sameAs = [contact.linkedin, ...contact.profiles].filter(Boolean);
+
 /** Site-wide: the company as a local business, plus the website itself. */
 export const siteLd = {
   "@context": "https://schema.org",
@@ -23,6 +25,9 @@ export const siteLd = {
       "@type": "ProfessionalService",
       "@id": ORG_ID,
       name: site.name,
+      alternateName: ["Sheba Byte", "ShebaByte Software Company"],
+      slogan: "Software development company in Ethiopia",
+      disambiguatingDescription: "ShebaByte is a software development company in Addis Ababa, Ethiopia that builds websites, mobile apps and business systems.",
       url: site.url,
       logo: `${site.url}/icon.svg`,
       image: `${site.url}/opengraph-image`,
@@ -38,7 +43,7 @@ export const siteLd = {
         name: "Services",
         itemListElement: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.title, url: `${site.url}/services/${s.slug}` } })),
       },
-      ...(contact.linkedin ? { sameAs: [contact.linkedin] } : {}),
+      ...(sameAs.length ? { sameAs } : {}),
     },
     { "@type": "WebSite", "@id": WEBSITE_ID, url: site.url, name: site.name, description: site.description, inLanguage: "en", publisher: { "@id": ORG_ID } },
   ],

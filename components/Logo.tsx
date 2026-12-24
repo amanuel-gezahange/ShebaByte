@@ -14,7 +14,7 @@ export function CrownMark({ className = "h-9 w-9" }: { className?: string }) {
 
 export default function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-2.5" aria-label="ShebaByte home">
+    <Link href="/" className="flex items-center gap-2.5" aria-label="ShebaByte, software company in Ethiopia: home">
       <CrownMark />
       <span className="font-display text-xl font-bold tracking-tight text-fg">Sheba<span className="text-accent">Byte</span></span>
     </Link>

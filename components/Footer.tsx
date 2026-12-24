@@ -29,6 +29,7 @@ export default function Footer() {
             <li><a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="inline-block py-1 hover:text-fg">WhatsApp</a></li>
             <li><a href={`mailto:${contact.email}`} className="inline-block py-1 hover:text-fg">{contact.email}</a></li>
             {contact.linkedin && <li><a href={contact.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 py-1 hover:text-fg"><LinkedInIcon className="h-4 w-4" />LinkedIn</a></li>}
+            {contact.profiles.map((u) => <li key={u}><a href={u} target="_blank" rel="noopener noreferrer me" className="inline-block py-1 hover:text-fg">{u.includes("google.com/maps") ? "Google Maps" : new URL(u).hostname.replace(/^www\./, "").split(".")[0].replace(/^./, (c) => c.toUpperCase())}</a></li>)}
           </ul>
         </div>
       </div>
