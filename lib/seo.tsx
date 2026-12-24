@@ -36,7 +36,7 @@ export const siteLd = {
       telephone: contact.phones[0].replace(/\s/g, ""),
       address: { "@type": "PostalAddress", streetAddress: "Saris, Adey Ababa", addressLocality: "Addis Ababa", addressCountry: "ET" },
       areaServed,
-      knowsAbout: ["Software development", "Website development", "Web design", "Mobile app development", "Business management systems", "Inventory management software", "Point of sale systems", "School management systems"],
+      knowsAbout: ["Software development", "Website development", "Web design", "Mobile app development", "Business management systems", "ERP systems", "Enterprise resource planning", "Artificial intelligence", "AI chatbots", "Business process automation", "Inventory management software", "Point of sale systems", "School management systems"],
       contactPoint: { "@type": "ContactPoint", contactType: "sales", telephone: contact.phones[0].replace(/\s/g, ""), email: contact.email, areaServed: "ET", availableLanguage: ["English", "Amharic"] },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
@@ -78,7 +78,7 @@ export const locationLd = (l: { name: string; title: string; description: string
   "@context": "https://schema.org",
   "@type": "Service",
   name: l.title,
-  serviceType: "Software and website development",
+  serviceType: "Software, ERP, AI and website development",
   description: l.description,
   url: `${site.url}/locations/${l.slug}`,
   provider: { "@id": ORG_ID },

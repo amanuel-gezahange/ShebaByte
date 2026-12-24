@@ -71,7 +71,7 @@ export default async function Hero() {
             Software built around <span className="text-gradient">how your business works.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed">
-            ShebaByte builds websites, mobile apps and custom software for businesses in Addis Ababa and across Ethiopia. Whatever your business needs, you get a fixed price before we start and a team that stays after launch.
+            ShebaByte builds websites, mobile apps, custom software, ERP systems and AI solutions for businesses in Addis Ababa and across Ethiopia. Whatever your business needs, you get a fixed price before we start and a team that stays after launch.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-wa !px-6 !py-3.5 !text-base"><MessageCircle className="h-5 w-5" aria-hidden /> Message us on WhatsApp</a>

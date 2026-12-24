@@ -26,6 +26,8 @@ const serviceText: Record<string, { name: string; text: string }> = {
   "website-development": { name: "ድረ-ገጽ ዲዛይን እና ልማት", text: "በማንኛውም ስልክ ላይ በፍጥነት የሚከፈት፣ ደንበኞች በጉግል በቀላሉ የሚያገኙት እና በድርጅትዎ ላይ እምነት የሚጥሉበት ፕሮፌሽናል ድረ-ገጽ።" },
   "custom-software-development": { name: "ለድርጅትዎ የተለየ ሶፍትዌር", text: "ዝግጁ ሶፍትዌር ከሥራዎ ጋር ሳይስማማ ሲቀር፣ በድርጅትዎ የአሠራር መንገድ ላይ ተመሥርቶ የሚሠራ ሥርዓት።" },
   "business-management-systems": { name: "የንግድ አስተዳደር ሥርዓቶች", text: "የድርጅትዎን የዕለት ተዕለት ሥራ፣ ሽያጭ፣ ደንበኞች፣ ሠራተኞች እና ሪፖርቶች በአንድ ቦታ የሚይዙ ሥርዓቶች።" },
+  "erp-systems": { name: "ERP ሥርዓቶች", text: "ሂሳብ አያያዝ፣ ክምችት፣ ሽያጭ፣ ግዥ እና የሰው ኃይል በአንድ ሥርዓት ውስጥ የሚያገናኝ፣ በድርጅትዎ አሠራር ላይ የተመሠረተ ERP።" },
+  "ai-solutions": { name: "AI መፍትሔዎች እና አውቶሜሽን", text: "ደጋግሞ የሚደገም ሥራን የሚቀንሱ ተግባራዊ AI እና አውቶሜሽን፦ ቻትቦቶች፣ ሰነዶችን ማንበብ፣ ሪፖርቶች እና የሥራ ፍሰት።" },
   "mobile-app-development": { name: "የሞባይል መተግበሪያ ልማት", text: "ለደንበኞችዎ ወይም ለሠራተኞችዎ፣ ሰዎች በእውነት በሚጠቀሙባቸው ስልኮች እና ኔትወርክ ላይ በደንብ የሚሠሩ መተግበሪያዎች።" },
 };
 
@@ -48,7 +50,7 @@ export default function AmharicPage() {
             ንግድዎን ወደፊት የሚያራምድ <span className="text-gradient">ሶፍትዌር እና ድረ-ገጽ</span> እንሠራለን።
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-loose text-muted">
-            ሼባባይት (ShebaByte) በኢትዮጵያ የሚገኝ የሶፍትዌር ልማት ኩባንያ ነው። በአዲስ አበባ እና በመላ አገሪቱ ላሉ ድርጅቶች ድረ-ገጾችን፣ ለድርጅትዎ የተለየ ሶፍትዌር፣ የንግድ አስተዳደር ሥርዓቶችን እንዲሁም የሞባይል መተግበሪያዎችን እንሠራለን።
+            ሼባባይት (ShebaByte) በኢትዮጵያ የሚገኝ የሶፍትዌር ልማት ኩባንያ ነው። በአዲስ አበባ እና በመላ አገሪቱ ላሉ ድርጅቶች ድረ-ገጾችን፣ ለድርጅትዎ የተለየ ሶፍትዌር፣ የንግድ አስተዳደር እና ERP ሥርዓቶችን፣ AI መፍትሔዎችን እና አውቶሜሽንን እንዲሁም የሞባይል መተግበሪያዎችን እንሠራለን።
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-wa !px-6 !py-3"><MessageCircle className="h-4 w-4" aria-hidden /> በዋትስአፕ ይጻፉልን</a>

@@ -3,12 +3,12 @@ import { ArrowRight } from "lucide-react";
 import { services } from "@/lib/data";
 import Section from "./Section";
 
-// Wide, narrow / narrow, wide: an uneven grid instead of four identical cards.
-const span = ["lg:col-span-3", "lg:col-span-2", "lg:col-span-2", "lg:col-span-3"];
+// Wide, narrow / narrow, wide / wide, narrow: an uneven grid instead of identical cards.
+const span = ["lg:col-span-3", "lg:col-span-2", "lg:col-span-2", "lg:col-span-3", "lg:col-span-3", "lg:col-span-2"];
 
 export default function Services() {
   return (
-    <Section id="services" eyebrow="What we do" title="Four things we build, and build properly" text="ShebaByte is a software development company in Ethiopia. Pick what sounds closest to your problem; if you are not sure, we will help you decide.">
+    <Section id="services" eyebrow="What we do" title="Six things we build, and build properly" text="ShebaByte is a software development company in Ethiopia. Pick what sounds closest to your problem; if you are not sure, we will help you decide.">
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
         {services.map((s, i) => (
           <Link key={s.slug} href={`/services/${s.slug}`} className={`card card-hover group flex flex-col p-7 sm:p-8 ${span[i % span.length]}`}>

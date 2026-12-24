@@ -1,4 +1,4 @@
-import { MessagesSquare, Wallet, ShieldCheck, LifeBuoy, Smartphone, Globe, Code, Store, type LucideIcon } from "lucide-react";
+import { MessagesSquare, Wallet, ShieldCheck, LifeBuoy, Smartphone, Globe, Code, Store, Boxes, Sparkles, type LucideIcon } from "lucide-react";
 
 export const steps = [
   { title: "Free first chat", text: "Tell us about your business, by WhatsApp, phone or in person. No cost, no pressure." },
@@ -15,7 +15,7 @@ export const reasons: { icon: LucideIcon; title: string; text: string }[] = [
   { icon: LifeBuoy, title: "We stay after launch", text: "Training, fixes and changes after launch, from people who pick up the phone." },
 ];
 
-export const needs = ["A website", "Custom software or a business system", "A mobile app", "Not sure yet — let's talk"] as const;
+export const needs = ["A website", "Custom software, ERP or a business system", "A mobile app", "AI or automation", "Not sure yet — let's talk"] as const;
 
 export const site = {
   name: "ShebaByte",
@@ -23,13 +23,16 @@ export const site = {
     process.env.NEXT_PUBLIC_SITE_URL ??
     (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
   // Shown in search results: keep the title under ~60 characters and the description under ~160.
-  title: "ShebaByte — Software Development Company in Ethiopia",
+  title: "ShebaByte — Software, ERP & AI Company in Ethiopia",
   description:
-    "ShebaByte is a software company in Ethiopia building websites, custom software, business systems and mobile apps for businesses in Addis Ababa and nationwide.",
+    "ShebaByte is a software company in Ethiopia building websites, ERP and business systems, AI solutions, automation and mobile apps for businesses in Addis Ababa and nationwide.",
   keywords: [
     "software development company in Ethiopia", "software company in Addis Ababa", "website development Ethiopia", "web design Ethiopia",
     "custom software Ethiopia", "mobile app development Ethiopia", "POS system Ethiopia", "inventory management software Ethiopia",
-    "IT company Ethiopia", "school management system Ethiopia", "restaurant POS Ethiopia", "ShebaByte",
+    "IT company Ethiopia", "school management system Ethiopia", "restaurant POS Ethiopia",
+    "ERP Ethiopia", "ERP software Ethiopia", "ERP system Addis Ababa", "ERP implementation Ethiopia", "accounting software Ethiopia", "HR and payroll software Ethiopia",
+    "AI solutions Ethiopia", "artificial intelligence Ethiopia", "AI company Addis Ababa", "AI chatbot Ethiopia", "WhatsApp chatbot Ethiopia", "business automation Ethiopia", "machine learning Ethiopia",
+    "web application development Ethiopia", "e-commerce website Ethiopia", "digital transformation Ethiopia", "IT solutions Addis Ababa", "ShebaByte",
   ],
   areas: ["Addis Ababa", "Adama", "Hawassa", "Bahir Dar", "Dire Dawa", "Ethiopia"],
 };
@@ -164,10 +167,68 @@ export const services: Service[] = [
       { q: "Do you maintain the app after launch?", a: "Yes. We fix problems, release updates and add features when you need them." },
     ],
   },
+  {
+    slug: "erp-systems",
+    icon: Boxes,
+    name: "ERP systems",
+    title: "ERP Software & Implementation in Ethiopia",
+    description: "ERP systems for Ethiopian businesses: accounting, inventory, sales, purchasing, HR and payroll in one system, built around how you work. Fixed price in birr.",
+    summary: "One ERP system for accounting, stock, sales, purchasing and HR, so every department works from the same numbers.",
+    intro: [
+      "An ERP (enterprise resource planning) system joins the parts of a company that usually live apart: accounting, inventory, sales, purchasing, HR and payroll. When they share one set of records, the stock count matches the invoice, the invoice matches the books, and the owner sees the real figures without waiting for someone to compile them.",
+      "ShebaByte designs, builds and sets up ERP systems for companies in Addis Ababa and across Ethiopia. We start with the departments that cause the most trouble today, build around your own processes instead of forcing you into a foreign product, and agree a fixed price in birr before we start.",
+    ],
+    includes: [
+      { title: "Accounting and finance", text: "Invoices, payments, expenses and ledgers in one place, with reports that follow the way your business keeps its books." },
+      { title: "Inventory and warehouses", text: "Stock levels across shops, stores and branches, with movements, transfers and low-stock alerts." },
+      { title: "Sales and purchasing", text: "Quotations, orders, supplier purchases and customer balances, connected to stock and accounts automatically." },
+      { title: "HR and payroll", text: "Employee records, attendance, leave and payroll prepared from the same system." },
+      { title: "Multi-branch and roles", text: "Several branches in one system, with a login for each person and access limited to their role." },
+      { title: "Migration, training and support", text: "We move your existing records in, train every department and stay available after launch." },
+    ],
+    goodFor: ["Manufacturers and importers", "Wholesalers, distributors and retail chains", "Construction and contracting companies", "Hospitals, schools and service companies", "Businesses with several branches or warehouses"],
+    faqs: [
+      { q: "What is an ERP system?", a: "ERP stands for enterprise resource planning. It is one system that connects accounting, inventory, sales, purchasing, HR and payroll, so every department works from the same up-to-date records." },
+      { q: "Do you build an ERP from scratch or customise an existing one?", a: "We build around the way your company works, using foundations we have already built, so you do not pay for everything from zero and you do not have to bend your business to fit a foreign product." },
+      { q: "Can we start with one department and add more later?", a: "Yes. Most companies start with the part that hurts most, such as inventory or accounting, and add sales, purchasing and HR once the team is comfortable." },
+      { q: "How much does an ERP system cost in Ethiopia?", a: "It depends on how many departments and users it covers. After a free first chat we send a written scope and a fixed price in birr, so you know the full cost before we start." },
+      { q: "Can you move our existing data into the ERP?", a: "Yes. We import customers, suppliers, products, stock and balances from your spreadsheets and old systems, so you do not start from an empty system." },
+      { q: "Does it work on phones, and without special hardware?", a: "Yes. It runs in the browser on ordinary phones, tablets and computers, from the office or on the road." },
+    ],
+  },
+  {
+    slug: "ai-solutions",
+    icon: Sparkles,
+    name: "AI solutions & automation",
+    title: "AI Solutions & Business Automation in Ethiopia",
+    description: "Practical AI for Ethiopian businesses: chatbots, document processing, reports and workflow automation that save staff time. Fixed price in birr, you own the result.",
+    summary: "Practical AI and automation that take repetitive work off your team: chatbots, documents, reports and routine tasks.",
+    intro: [
+      "Artificial intelligence is useful to a business when it does a specific, boring job well: answering the same customer questions at midnight, reading a pile of invoices, or turning raw sales data into a report. ShebaByte builds AI solutions and automation for businesses in Ethiopia that focus on exactly those jobs.",
+      "We start by finding the repetitive work that costs your team the most hours, tell you honestly whether AI is the right tool for it (sometimes a simple automation is better), and build a solution that connects to the systems you already use.",
+    ],
+    includes: [
+      { title: "AI chatbots and assistants", text: "Assistants for your website, WhatsApp or Telegram that answer common questions, take orders and hand over to a person when needed." },
+      { title: "Document and data processing", text: "Read invoices, forms and records, pull out the important fields and enter them into your system automatically." },
+      { title: "Workflow automation", text: "Connect your tools so routine steps such as approvals, reminders and report sending happen without anyone doing them by hand." },
+      { title: "Reports and insights", text: "Turn the data in your business into summaries, forecasts and alerts that help owners and managers decide." },
+      { title: "AI inside your systems", text: "Add smart features to your website, ERP or business system instead of buying yet another separate tool." },
+      { title: "Safe, controlled and supported", text: "Your data stays under your control, a person can always review what the AI does, and we support the solution after launch." },
+    ],
+    goodFor: ["Customer support and sales enquiries", "Companies buried in paperwork and forms", "Owners who want reports without spreadsheets", "Shops, clinics, schools and service companies", "Teams repeating the same task every day"],
+    faqs: [
+      { q: "What can AI do for a small or medium business in Ethiopia?", a: "The most common wins are chatbots that answer customers around the clock, automatic reading of documents and invoices, and reports built from your own data. We help you pick the one that saves the most time first." },
+      { q: "Do we need a lot of data or special equipment?", a: "No. Most practical business AI uses ready-made models through the internet, connected to your own information. You need your normal phones and computers." },
+      { q: "Can the chatbot work in Amharic as well as English?", a: "We build it for the languages your customers use. Amharic quality depends on the AI model, so we test it on your real questions before launch and tell you plainly how well it works." },
+      { q: "Is our business data safe?", a: "We design the solution so you control what the AI can see, keep sensitive records out of it where they should stay private, and let a person review important decisions." },
+      { q: "How much does an AI project cost?", a: "It depends on the job. We usually begin with a small, clearly defined first project, and send a written scope and a fixed price in birr before any work begins." },
+      { q: "Can you add AI to our existing website or system?", a: "Yes. We can connect AI features to a website, ERP or business system you already have, whether we built it or not." },
+    ],
+  },
 ];
 
 export const faqs = [
-  { q: "What does ShebaByte do?", a: "ShebaByte is a software development company in Ethiopia. We build websites, custom software, business management systems and mobile apps for businesses." },
+  { q: "What does ShebaByte do?", a: "ShebaByte is a software development company in Ethiopia. We build websites, custom software, ERP and business management systems, AI solutions and automation, and mobile apps for businesses." },
   { q: "Where are you based, and who do you work with?", a: "We are based in Ethiopia and work with businesses in Addis Ababa and across the country: in person where we can, and by phone, WhatsApp and video call everywhere else." },
   { q: "How much does a project cost?", a: "It depends on the size and features. After a free chat we send a clear, fixed price in birr so you know exactly what to expect." },
   { q: "How long will it take?", a: "It depends on the scope. We agree on a clear timeline before starting and keep you updated along the way." },
