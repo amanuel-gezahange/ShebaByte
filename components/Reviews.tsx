@@ -36,12 +36,11 @@ export default async function Reviews() {
             </span>
           </div>
         </div>
-        {/* One review stands alone; more flow into a wall of uneven columns, with the newest highlighted. */}
-        <div className={`mt-12 sm:mt-14 ${rest.length > 1 ? "gap-5 md:columns-2 lg:columns-3" : rest.length ? "max-w-4xl gap-5 md:columns-2" : "max-w-2xl"}`}>
-          <ReviewCard r={first} featured />
-          {rest.map((r) => <ReviewCard key={r.id} r={r} />)}
+        {/* Equal-size cards; long quotes are clamped with a Read more toggle. */}
+        <div className={`mt-10 grid gap-5 ${rest.length > 1 ? "md:grid-cols-2 lg:grid-cols-3" : rest.length ? "max-w-3xl md:grid-cols-2" : "max-w-md"}`}>
+          {[first, ...rest].map((r) => <ReviewCard key={r.id} r={r} />)}
         </div>
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-4">
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
           <p>Worked with us? <Link href="/review" className="link">Leave your review <ArrowRight className="inline h-4 w-4" aria-hidden /></Link></p>
           {stats.count > ON_HOME && <Link href="/reviews" className="btn btn-outline">Read all {stats.count.toLocaleString("en-US")} reviews <ArrowRight className="h-4 w-4" aria-hidden /></Link>}
         </div>
